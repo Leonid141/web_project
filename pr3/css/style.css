@@ -48,6 +48,13 @@ body {
     line-height: 1.6;
     color: var(--color-text);
     background-color: var(--color-bg);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
 }
 
 a {
@@ -1396,12 +1403,11 @@ header nav a[href^="tel"] {
 }
 
 .auth-page {
-    min-height: calc(100vh - 72px - 300px);
+    flex: 1;
     display: flex;
     align-items: flex-start;
     justify-content: center;
-    padding: 3rem 2rem;
-    background: linear-gradient(rgba(11, 17, 32, 0.85), rgba(11, 17, 32, 0.85));
+    padding: 4rem 2rem;
     background-color: var(--color-dark);
 }
 
@@ -1573,7 +1579,7 @@ footer {
     background-color: var(--color-dark);
     color: var(--color-white);
     padding: 4rem 2rem 1.5rem;
-    margin-top: 4rem;
+    margin-top: 0;
 }
 
 .footer-grid {
