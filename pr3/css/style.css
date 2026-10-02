@@ -975,10 +975,17 @@ header nav a[href^="tel"] {
 .page-header {
     display: flex;
     justify-content: space-between;
-    align-items: flex-start;
+    align-items: center;
     margin-bottom: 2.5rem;
     flex-wrap: wrap;
-    gap: 1rem;
+    gap: 1.5rem;
+    background: transparent;
+    padding: 0;
+}
+
+.page-header > div:first-child {
+    flex: 1;
+    min-width: 300px;
 }
 
 .page-header h1 {
@@ -988,12 +995,13 @@ header nav a[href^="tel"] {
     margin-bottom: 0.5rem;
 }
 
-.page-header > p {
+.page-header > div:first-child > p {
     color: var(--color-text-gray);
     font-size: var(--font-size-small);
+    margin: 0;
 }
 
-.page-header > div {
+.page-header > div:last-child {
     display: flex;
     gap: 1rem;
     flex-wrap: wrap;
