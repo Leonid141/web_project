@@ -9,11 +9,11 @@
 <body>
     <header>
         <nav>
-            <a href="main.html" class="logo">
+            <a href="index.html" class="logo">
                 AUTOPRO <span>SERVICE</span>
             </a>
             <ul>
-                <li><a href="main.html">Главная</a></li>
+                <li><a href="index.html">Главная</a></li>
                 <li><a href="services.html" class="active">Услуги</a></li>
                 <li><a href="booking.html">Бронирование услуги</a></li>
                 <li><a href="orders.html">Заказы</a></li>
@@ -31,133 +31,132 @@
     <main class="services-page">
         <h1>Каталог услуг</h1>
 
-        <section class="catalog-section">
+        <div class="catalog-toolbar">
+            <form>
+                <label for="service-search">Поиск услуги для ремонта автомобиля...</label>
+                <input type="search" id="service-search" name="search">
+            </form>
+            <div class="sort-wrapper">
+                <label for="sort">Сортировать по:</label>
+                <select id="sort" name="sort">
+                    <option value="popular">Популярность</option>
+                    <option value="price-asc">Цена: по возрастанию</option>
+                    <option value="price-desc">Цена: по убыванию</option>
+                    <option value="duration">Длительность</option>
+                </select>
+            </div>
+        </div>
 
-            <div class="catalog-toolbar">
-                <form>
-                    <label for="service-search">Поиск услуги для ремонта автомобиля...</label>
-                    <input type="search" id="service-search" name="search">
-                </form>
-                <div class="sort-wrapper">
-                    <label for="sort">Сортировать по:</label>
-                    <select id="sort" name="sort">
-                        <option value="popular">Популярность</option>
-                        <option value="price-asc">Цена: по возрастанию</option>
-                        <option value="price-desc">Цена: по убыванию</option>
-                        <option value="duration">Длительность</option>
-                    </select>
+        <h2>Все услуги</h2>
+
+        <div class="catalog-grid">
+            <article class="catalog-card">
+                <div class="catalog-card-header">
+                    <p class="category">ДИАГНОСТИКА ДВИГАТЕЛЯ</p>
+                    <p class="duration">45 минут</p>
                 </div>
-            </div>
+                <h3>Компьютерное диагностическое сканирование</h3>
+                <p>Полное электронное сканирование автомобильных систем с анализом показаний ошибок.</p>
+                <div class="catalog-card-footer">
+                    <div>
+                        <p class="price-label">ОРИЕНТИРОВОЧНАЯ ЦЕНА</p>
+                        <p class="price"><strong>4000 - 6000 ₽</strong></p>
+                    </div>
+                    <a href="booking.html" class="btn-primary">Забронировать</a>
+                </div>
+            </article>
 
-            <div class="catalog-grid">
-                <article class="catalog-card">
-                    <div class="catalog-card-header">
-                        <p class="category">ДИАГНОСТИКА ДВИГАТЕЛЯ</p>
-                        <p class="duration">45 минут</p>
+            <article class="catalog-card">
+                <div class="catalog-card-header">
+                    <p class="category">ТОРМОЗА И РОТОРЫ</p>
+                    <p class="duration">1.5 часа</p>
+                </div>
+                <h3>Замена передних тормозных колодок</h3>
+                <p>Новые керамические тормозные колодки премиум-класса с системой очистки суппортов.</p>
+                <div class="catalog-card-footer">
+                    <div>
+                        <p class="price-label">ОРИЕНТИРОВОЧНАЯ ЦЕНА</p>
+                        <p class="price"><strong>6500 - 10000 ₽</strong></p>
                     </div>
-                    <h3>Компьютерное диагностическое сканирование</h3>
-                    <p>Полное электронное сканирование автомобильных систем с анализом показаний ошибок.</p>
-                    <div class="catalog-card-footer">
-                        <div>
-                            <p class="price-label">ОРИЕНТИРОВОЧНАЯ ЦЕНА</p>
-                            <p class="price"><strong>4000 - 6000 ₽</strong></p>
-                        </div>
-                        <a href="booking.html" class="btn-primary">Забронировать</a>
-                    </div>
-                </article>
+                    <a href="booking.html" class="btn-primary">Забронировать</a>
+                </div>
+            </article>
 
-                <article class="catalog-card">
-                    <div class="catalog-card-header">
-                        <p class="category">ТОРМОЗА И РОТОРЫ</p>
-                        <p class="duration">1.5 часа</p>
+            <article class="catalog-card">
+                <div class="catalog-card-header">
+                    <p class="category">ШИНЫ И РЕГУЛИРОВКА</p>
+                    <p class="duration">1 час</p>
+                </div>
+                <h3>Лазерная регулировка с 4 колесами</h3>
+                <p>Точная оптическая калибровка схождения колеса, ролика и развала.</p>
+                <div class="catalog-card-footer">
+                    <div>
+                        <p class="price-label">ОРИЕНТИРОВОЧНАЯ ЦЕНА</p>
+                        <p class="price"><strong>5000 - 7500 ₽</strong></p>
                     </div>
-                    <h3>Замена передних тормозных колодок</h3>
-                    <p>Новые керамические тормозные колодки премиум-класса с системой очистки суппортов.</p>
-                    <div class="catalog-card-footer">
-                        <div>
-                            <p class="price-label">ОРИЕНТИРОВОЧНАЯ ЦЕНА</p>
-                            <p class="price"><strong>6500 - 10000 ₽</strong></p>
-                        </div>
-                        <a href="booking.html" class="btn-primary">Забронировать</a>
-                    </div>
-                </article>
+                    <a href="booking.html" class="btn-primary">Забронировать</a>
+                </div>
+            </article>
 
-                <article class="catalog-card">
-                    <div class="catalog-card-header">
-                        <p class="category">ШИНЫ И РЕГУЛИРОВКА</p>
-                        <p class="duration">1 час</p>
+            <article class="catalog-card">
+                <div class="catalog-card-header">
+                    <p class="category">ДИАГНОСТИКА ДВИГАТЕЛЯ</p>
+                    <p class="duration">30 минут</p>
+                </div>
+                <h3>Промывка и замена синтетического масла</h3>
+                <p>Замена масляного фильтра и обновление масла премиум-класса с общей проверкой уровня.</p>
+                <div class="catalog-card-footer">
+                    <div>
+                        <p class="price-label">ОРИЕНТИРОВОЧНАЯ ЦЕНА</p>
+                        <p class="price"><strong>3500 - 6500 ₽</strong></p>
                     </div>
-                    <h3>Лазерная регулировка с 4 колесами</h3>
-                    <p>Точная оптическая калибровка схождения колеса, ролика и развала.</p>
-                    <div class="catalog-card-footer">
-                        <div>
-                            <p class="price-label">ОРИЕНТИРОВОЧНАЯ ЦЕНА</p>
-                            <p class="price"><strong>5000 - 7500 ₽</strong></p>
-                        </div>
-                        <a href="booking.html" class="btn-primary">Забронировать</a>
-                    </div>
-                </article>
+                    <a href="booking.html" class="btn-primary">Забронировать</a>
+                </div>
+            </article>
 
-                <article class="catalog-card">
-                    <div class="catalog-card-header">
-                        <p class="category">ДИАГНОСТИКА ДВИГАТЕЛЯ</p>
-                        <p class="duration">30 минут</p>
+            <article class="catalog-card">
+                <div class="catalog-card-header">
+                    <p class="category">СИСТЕМЫ ЭЛЕКТРИКИ</p>
+                    <p class="duration">45 минут</p>
+                </div>
+                <h3>Диагностика и установка аккумулятора</h3>
+                <p>Нагрузочное испытание существующего автомобильного аккумулятора и очистка клемм, установка нового.</p>
+                <div class="catalog-card-footer">
+                    <div>
+                        <p class="price-label">ОРИЕНТИРОВОЧНАЯ ЦЕНА</p>
+                        <p class="price"><strong>7500 - 12000 ₽</strong></p>
                     </div>
-                    <h3>Промывка и замена синтетического масла</h3>
-                    <p>Замена масляного фильтра и обновление масла премиум-класса с общей проверкой уровня.</p>
-                    <div class="catalog-card-footer">
-                        <div>
-                            <p class="price-label">ОРИЕНТИРОВОЧНАЯ ЦЕНА</p>
-                            <p class="price"><strong>3500 - 6500 ₽</strong></p>
-                        </div>
-                        <a href="booking.html" class="btn-primary">Забронировать</a>
-                    </div>
-                </article>
+                    <a href="booking.html" class="btn-primary">Забронировать</a>
+                </div>
+            </article>
 
-                <article class="catalog-card">
-                    <div class="catalog-card-header">
-                        <p class="category">СИСТЕМЫ ЭЛЕКТРИКИ</p>
-                        <p class="duration">45 минут</p>
+            <article class="catalog-card">
+                <div class="catalog-card-header">
+                    <p class="category">СИСТЕМЫ ЭЛЕКТРИКИ</p>
+                    <p class="duration">1 час</p>
+                </div>
+                <h3>Заправка газом кондиционера</h3>
+                <p>Удаление оставшейся влаги из системы и точная заправка хладагентом.</p>
+                <div class="catalog-card-footer">
+                    <div>
+                        <p class="price-label">ОРИЕНТИРОВОЧНАЯ ЦЕНА</p>
+                        <p class="price"><strong>5500 - 9000 ₽</strong></p>
                     </div>
-                    <h3>Диагностика и установка аккумулятора</h3>
-                    <p>Нагрузочное испытание существующего автомобильного аккумулятора и очистка клемм, установка нового.</p>
-                    <div class="catalog-card-footer">
-                        <div>
-                            <p class="price-label">ОРИЕНТИРОВОЧНАЯ ЦЕНА</p>
-                            <p class="price"><strong>7500 - 12000 ₽</strong></p>
-                        </div>
-                        <a href="booking.html" class="btn-primary">Забронировать</a>
-                    </div>
-                </article>
-
-                <article class="catalog-card">
-                    <div class="catalog-card-header">
-                        <p class="category">СИСТЕМЫ ЭЛЕКТРИКИ</p>
-                        <p class="duration">1 час</p>
-                    </div>
-                    <h3>Заправка газом кондиционера</h3>
-                    <p>Удаление оставшейся влаги из системы и точная заправка хладагентом.</p>
-                    <div class="catalog-card-footer">
-                        <div>
-                            <p class="price-label">ОРИЕНТИРОВОЧНАЯ ЦЕНА</p>
-                            <p class="price"><strong>5500 - 9000 ₽</strong></p>
-                        </div>
-                        <a href="booking.html" class="btn-primary">Забронировать</a>
-                    </div>
-                </article>
-            </div>
-        </section>
+                    <a href="booking.html" class="btn-primary">Забронировать</a>
+                </div>
+            </article>
+        </div>
     </main>
 
     <footer>
         <div class="footer-grid">
-            <section>
+            <div>
                 <div class="footer-logo">
                     AUTOPRO SERVICE
                 </div>
                 <p>Профессиональная диагностика, ремонт и регулярное техническое обслуживание. Обеспечение потребностей вашего автомобиля с абсолютной прозрачностью и соблюдением высоких современных стандартов.</p>
-            </section>
-            <section>
+            </div>
+            <div>
                 <h2>УСЛУГИ</h2>
                 <ul>
                     <li><a href="#">Диагностика моторного масла</a></li>
@@ -165,21 +164,21 @@
                     <li><a href="#">Регулировка положения колёс и шин</a></li>
                     <li><a href="#">Системы электрики</a></li>
                 </ul>
-            </section>
-            <section>
+            </div>
+            <div>
                 <h2>КОМПАНИЯ</h2>
                 <ul>
                     <li><a href="#">О нас</a></li>
                     <li><a href="#">Наши механики</a></li>
                 </ul>
-            </section>
-            <section>
+            </div>
+            <div>
                 <h2>ПОСЕТИТЕ НАШ МАГАЗИН</h2>
                 <address>
                     г. Москва, ул. Автозаводская, д. 23, стр. 1<br>
                     Пн - Сб: 8:00 - 18:00
                 </address>
-            </section>
+            </div>
         </div>
         <div class="footer-bottom">
             <p>&copy; 2026 Сервис AutoPro. Все права защищены.</p>
