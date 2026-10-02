@@ -134,8 +134,6 @@ header {
     background-color: var(--color-dark);
     color: var(--color-white);
     padding: 1rem 0;
-    position: sticky;
-    top: 0;
     z-index: 100;
 }
 
