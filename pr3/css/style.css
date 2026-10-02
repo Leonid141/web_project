@@ -1601,7 +1601,7 @@ footer section h2 {
     margin-bottom: 1rem;
 }
 
-footer section > p {
+footer. footer-grid > div > p {
     color: #94A3B8;
     font-size: var(--font-size-small);
     line-height: 1.6;
