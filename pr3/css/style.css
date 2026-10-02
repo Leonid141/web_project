@@ -1781,3 +1781,24 @@ footer address {
         font-size: 1.75rem;
     }
 }
+
+footer .footer-grid > div > p,
+footer .footer-grid ul a,
+footer .footer-grid address {
+    color: #94A3B8 !important;
+}
+
+footer .footer-grid h2 {
+    color: #FFFFFF !important;
+}
+
+.footer-bottom p {
+    color: #64748B !important;
+}
+
+.search-form .search-icon {
+    margin-left: 1rem;
+    opacity: 0.5;
+    flex-shrink: 0;
+    font-size: 1.25rem;
+}
