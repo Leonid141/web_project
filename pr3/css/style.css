@@ -438,61 +438,33 @@ header nav a[href^="tel"] {
     line-height: 1.6;
 }
 
+/* ============================================
+   4. КАТАЛОГ УСЛУГ (services.html)
+   ============================================ */
 .services-page {
-    display: grid;
-    grid-template-columns: 280px 1fr;
-    gap: 2rem;
     max-width: var(--container-max);
     margin: 0 auto;
     padding: var(--section-padding);
 }
 
-.categories-sidebar {
-    background: var(--color-white);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-lg);
-    padding: 1.5rem;
-    height: fit-content;
-    position: sticky;
-    top: 100px;
-}
-
-.categories-sidebar h2 {
-    font-size: 1.25rem;
+.services-page > h1 {
+    font-size: 2.5rem;
     font-weight: 700;
-    margin-bottom: 1rem;
+    margin-bottom: 2rem;
     color: var(--color-dark-secondary);
 }
 
-.categories-sidebar ul li a {
-    display: flex;
-    justify-content: space-between;
-    padding: 0.75rem 1rem;
-    border-radius: var(--radius);
-    color: var(--color-text);
-    font-size: var(--font-size-small);
-    transition: all 0.2s;
-}
-
-.categories-sidebar ul li a:hover,
-.categories-sidebar ul li a.active {
-    background-color: var(--color-dark);
-    color: var(--color-white);
-}
-
-.categories-sidebar ul li a span {
-    color: var(--color-text-gray);
-    font-size: var(--font-size-xs);
-}
-
-.categories-sidebar ul li a.active span {
-    color: var(--color-primary);
-}
-
-.catalog-main {
+.catalog-section {
     display: flex;
     flex-direction: column;
     gap: 2rem;
+}
+
+.catalog-section h2 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--color-dark-secondary);
+    margin-bottom: 1rem;
 }
 
 .catalog-toolbar {
@@ -515,6 +487,12 @@ header nav a[href^="tel"] {
     min-width: 250px;
 }
 
+.catalog-toolbar form label {
+    font-size: var(--font-size-small);
+    color: var(--color-text-gray);
+    white-space: nowrap;
+}
+
 .catalog-toolbar input[type="search"] {
     flex: 1;
     padding: 0.75rem 1rem;
@@ -529,12 +507,19 @@ header nav a[href^="tel"] {
     border-color: var(--color-primary);
 }
 
-.catalog-toolbar label {
-    font-size: var(--font-size-small);
-    color: var(--color-text-gray);
+.sort-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
 }
 
-.catalog-toolbar select {
+.sort-wrapper label {
+    font-size: var(--font-size-small);
+    color: var(--color-text-gray);
+    white-space: nowrap;
+}
+
+.sort-wrapper select {
     padding: 0.75rem 2rem 0.75rem 1rem;
     border: 1px solid var(--color-border);
     border-radius: var(--radius);
@@ -631,6 +616,33 @@ header nav a[href^="tel"] {
 .catalog-card .btn-primary {
     padding: 0.6rem 1.25rem;
     font-size: var(--font-size-small);
+    white-space: nowrap;
+}
+
+@media (max-width: 1024px) {
+    .catalog-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .catalog-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .catalog-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .catalog-toolbar form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .sort-wrapper {
+        justify-content: space-between;
+    }
 }
 
 .booking-page {
