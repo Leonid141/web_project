@@ -469,13 +469,6 @@ header nav a[href^="tel"] {
     gap: 2rem;
 }
 
-.catalog-section h2 {
-    font-size: 1.75rem;
-    font-weight: 700;
-    color: var(--color-dark-secondary);
-    margin-bottom: 1rem;
-}
-
 .catalog-toolbar {
     display: flex;
     justify-content: space-between;
