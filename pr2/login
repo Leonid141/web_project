@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Авторизация — AutoPro Service</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">AUTOPRO <span>SERVICE</span></a>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="services.html">Услуги</a></li>
+                <li><a href="booking.html">Бронирование услуги</a></li>
+                <li><a href="orders.html">Заказы</a></li>
+                <li><a href="admin.html">Панель администратора</a></li>
+            </ul>
+            <div>
+                <a href="tel:89624253101">8-962-425-31-01</a>
+                <a href="booking.html" class="btn-primary">Записаться на приём</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="auth-form">
+            <h1>Доступ к порталу AUTOPRO</h1>
+            <p>Выберите "Зарегистрироваться" или "Войти", если вы уже являетесь клиентом.</p>
+
+            <nav class="auth-tabs">
+                <ul>
+                    <li><a href="login.html" class="active">Авторизоваться</a></li>
+                    <li><a href="register.html">Зарегистрироваться</a></li>
+                </ul>
+            </nav>
+
+            <form action="#" method="post">
+                <div>
+                    <label for="email">Адрес электронной почты</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div>
+                    <label for="password">Пароль</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                <div>
+                    <label>
+                        <input type="checkbox" name="remember"> Запомнить меня
+                    </label>
+                    <a href="#">Забыли пароль?</a>
+                </div>
+                <button type="submit" class="btn-primary">Авторизоваться</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <section>
+                <h2>AUTOPRO SERVICE</h2>
+                <p>Профессиональная диагностика, ремонт и регулярное техническое обслуживание. Обеспечение потребностей вашего автомобиля с абсолютной прозрачностью и соблюдением высоких современных стандартов.</p>
+            </section>
+            <section>
+                <h2>УСЛУГИ</h2>
+                <ul>
+                    <li><a href="#">Диагностика моторного масла</a></li>
+                    <li><a href="#">Замена тормозных колодок</a></li>
+                    <li><a href="#">Регулировка положения колёс и шин</a></li>
+                    <li><a href="#">Системы электрики</a></li>
+                </ul>
+            </section>
+            <section>
+                <h2>КОМПАНИЯ</h2>
+                <ul>
+                    <li><a href="#">О нас</a></li>
+                    <li><a href="#">Наши механики</a></li>
+                </ul>
+            </section>
+            <section>
+                <h2>ПОСЕТИТЕ НАШ МАГАЗИН</h2>
+                <address>
+                    г. Москва, ул. Автозаводская, д. 23, стр. 1<br>
+                    Пн - Сб: 8:00 - 18:00
+                </address>
+            </section>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Сервис AutoPro. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>
