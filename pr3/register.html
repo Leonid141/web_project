@@ -9,23 +9,29 @@
 <body>
     <header>
         <nav>
-            <a href="index.html">AUTOPRO <span>SERVICE</span></a>
+            <a href="main.html" class="logo">
+                <img src="images/logo.svg" alt="" width="32" height="32">
+                AUTOPRO <span>SERVICE</span>
+            </a>
             <ul>
-                <li><a href="index.html">Главная</a></li>
+                <li><a href="main.html">Главная</a></li>
                 <li><a href="services.html">Услуги</a></li>
                 <li><a href="booking.html">Бронирование услуги</a></li>
                 <li><a href="orders.html">Заказы</a></li>
                 <li><a href="admin.html">Панель администратора</a></li>
             </ul>
             <div>
-                <a href="tel:89624253101">8-962-425-31-01</a>
+                <a href="tel:89624253101">
+                    <img src="images/phone.svg" alt="" width="16" height="16">
+                    8-962-425-31-01
+                </a>
                 <a href="booking.html" class="btn-primary">Записаться на приём</a>
             </div>
         </nav>
     </header>
 
-    <main>
-        <section class="auth-form">
+    <main class="auth-page">
+        <div class="auth-form">
             <h1>Доступ к порталу AUTOPRO</h1>
 
             <form action="#" method="post">
@@ -45,20 +51,23 @@
                     <label for="reg-password-confirm">Повторите пароль</label>
                     <input type="password" id="reg-password-confirm" name="password-confirm" required>
                 </div>
-                <div>
+                <div class="consent">
                     <label>
                         <input type="checkbox" name="consent" required> Я даю согласие на обработку персональных данных
                     </label>
                 </div>
                 <button type="submit" class="btn-primary">Зарегистрироваться</button>
             </form>
-        </section>
+        </div>
     </main>
 
     <footer>
         <div class="footer-grid">
             <section>
-                <h2>AUTOPRO SERVICE</h2>
+                <div class="footer-logo">
+                    <img src="images/logo.svg" alt="" width="32" height="32">
+                    AUTOPRO SERVICE
+                </div>
                 <p>Профессиональная диагностика, ремонт и регулярное техническое обслуживание. Обеспечение потребностей вашего автомобиля с абсолютной прозрачностью и соблюдением высоких современных стандартов.</p>
             </section>
             <section>
