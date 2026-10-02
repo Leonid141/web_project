@@ -4,29 +4,36 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Панель администратора — AutoPro Service</title>
-	<link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
         <nav>
-            <a href="index.html">AUTOPRO <span>SERVICE</span></a>
+            <a href="main.html" class="logo">
+                <img src="images/logo.svg" alt="" width="32" height="32">
+                AUTOPRO <span>SERVICE</span>
+            </a>
             <ul>
-                <li><a href="index.html">Главная</a></li>
+                <li><a href="main.html">Главная</a></li>
                 <li><a href="services.html">Услуги</a></li>
                 <li><a href="booking.html">Бронирование услуги</a></li>
                 <li><a href="orders.html">Заказы</a></li>
                 <li><a href="admin.html" class="active">Панель администратора</a></li>
             </ul>
             <div>
-                <a href="tel:89624253101">8-962-425-31-01</a>
+                <a href="tel:89624253101">
+                    <img src="images/phone.svg" alt="" width="16" height="16">
+                    8-962-425-31-01
+                </a>
                 <a href="booking.html" class="btn-primary">Записаться на приём</a>
             </div>
         </nav>
     </header>
 
-    <main>
-        <aside class="sidebar">
+    <div class="admin-page">
+        <aside class="admin-sidebar">
             <nav>
+                <h2>Меню</h2>
                 <ul>
                     <li><a href="#" class="active">Панель управления</a></li>
                     <li><a href="#">Заказы</a></li>
@@ -38,62 +45,67 @@
             </nav>
         </aside>
 
-        <section>
-            <header class="page-header">
-                <h1>Панель управления бронью</h1>
-                <p>Управляйте текущими бронированиями, назначениями и журналами расписаний.</p>
+        <main class="admin-content">
+            <header class="admin-header">
                 <div>
-                    <button type="button">Просмотр списка</button>
-                    <button type="button">Просмотр календаря</button>
+                    <h1>Панель управления бронью</h1>
+                    <p>Управляйте текущими бронированиями, назначениями и журналами расписаний.</p>
+                </div>
+                <div>
+                    <button type="button" class="btn-secondary">Просмотр списка</button>
+                    <button type="button" class="btn-secondary">Просмотр календаря</button>
                     <a href="booking.html" class="btn-primary">Новое бронирование</a>
                 </div>
             </header>
 
-            <section class="stats">
-		<h2>Статистика</h2>
-                <article>
+            <section class="stats-grid">
+                <article class="stat-card">
                     <h3>ЗАКАЗЫ НА СЕГОДНЯ</h3>
-                    <p><strong>12</strong></p>
-                    <p>+2 по сравнению со вчерашним днем</p>
+                    <p class="stat-value"><strong>12</strong></p>
+                    <p class="stat-change">+2 по сравнению со вчерашним днем</p>
                 </article>
-                <article>
+                <article class="stat-card">
                     <h3>ЕЖЕДНЕВНЫЙ ДОХОД</h3>
-                    <p><strong>68500.00 ₽</strong></p>
-                    <p>+15% по сравнению со средним показателем</p>
+                    <p class="stat-value"><strong>68500.00 ₽</strong></p>
+                    <p class="stat-change">+15% по сравнению со средним показателем</p>
                 </article>
-                <article>
+                <article class="stat-card">
                     <h3>АКТИВНЫЕ КЛИЕНТЫ</h3>
-                    <p><strong>245</strong></p>
-                    <p>+18 новых регистраций</p>
+                    <p class="stat-value"><strong>245</strong></p>
+                    <p class="stat-change">+18 новых регистраций</p>
                 </article>
-                <article>
+                <article class="stat-card">
                     <h3>СРЕДНИЙ РЕЙТИНГ</h3>
-                    <p><strong>4.7 / 5.0</strong></p>
-                    <p>На основе 850 отзывов</p>
+                    <p class="stat-value"><strong>4.7 / 5.0</strong></p>
+                    <p class="stat-change">На основе 850 отзывов</p>
                 </article>
             </section>
 
-            <section>
+            <section class="bookings-section">
                 <header>
                     <h2>Активная регистрация для бронирования</h2>
-                    <div>
-                        <label for="filter-mechanic">Все механики</label>
-                        <select id="filter-mechanic" name="mechanic">
-                            <option value="all">Все механики</option>
-                            <option value="gromov">Виктор Громов</option>
-                            <option value="zaitsev">Роман Зайцев</option>
-                            <option value="frolov">Евгений Фролов</option>
-                        </select>
-                        <label for="filter-status">Все статусы</label>
-                        <select id="filter-status" name="status">
-                            <option value="all">Все статусы</option>
-                            <option value="confirmed">Подтверждено</option>
-                            <option value="pending">В рассмотрении</option>
-                        </select>
+                    <div class="bookings-filters">
+                        <div>
+                            <label for="filter-mechanic">Все механики</label>
+                            <select id="filter-mechanic" name="mechanic">
+                                <option value="all">Все механики</option>
+                                <option value="gromov">Виктор Громов</option>
+                                <option value="zaitsev">Роман Зайцев</option>
+                                <option value="frolov">Евгений Фролов</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="filter-status">Все статусы</label>
+                            <select id="filter-status" name="status">
+                                <option value="all">Все статусы</option>
+                                <option value="confirmed">Подтверждено</option>
+                                <option value="pending">В рассмотрении</option>
+                            </select>
+                        </div>
                     </div>
                 </header>
 
-                <table>
+                <table class="bookings-table">
                     <thead>
                         <tr>
                             <th>КЛИЕНТ</th>
@@ -113,7 +125,7 @@
                             <td>Ср, 17 июня, 09:30</td>
                             <td>Виктор Громов</td>
                             <td><span class="status confirmed">ПОДТВЕРЖДЕНО</span></td>
-                            <td><button type="button">Управлять</button></td>
+                            <td><button type="button" class="btn-secondary">Управлять</button></td>
                         </tr>
                         <tr>
                             <td>Елена Новикова</td>
@@ -124,7 +136,7 @@
                             <td><span class="status pending">В РАССМОТРЕНИИ</span></td>
                             <td>
                                 <button type="button" class="btn-primary">Подтвердить</button>
-                                <button type="button">Управлять</button>
+                                <button type="button" class="btn-secondary">Управлять</button>
                             </td>
                         </tr>
                         <tr>
@@ -134,12 +146,50 @@
                             <td>Чт, 18 июня, 13:30</td>
                             <td>Евгений Фролов</td>
                             <td><span class="status confirmed">ПОДТВЕРЖДЕНО</span></td>
-                            <td><button type="button">Управлять</button></td>
+                            <td><button type="button" class="btn-secondary">Управлять</button></td>
                         </tr>
                     </tbody>
                 </table>
             </section>
-        </section>
-    </main>
+        </main>
+    </div>
+
+    <footer>
+        <div class="footer-grid">
+            <section>
+                <div class="footer-logo">
+                    <img src="images/logo.svg" alt="" width="32" height="32">
+                    AUTOPRO SERVICE
+                </div>
+                <p>Профессиональная диагностика, ремонт и регулярное техническое обслуживание. Обеспечение потребностей вашего автомобиля с абсолютной прозрачностью и соблюдением высоких современных стандартов.</p>
+            </section>
+            <section>
+                <h2>УСЛУГИ</h2>
+                <ul>
+                    <li><a href="#">Диагностика моторного масла</a></li>
+                    <li><a href="#">Замена тормозных колодок</a></li>
+                    <li><a href="#">Регулировка положения колёс и шин</a></li>
+                    <li><a href="#">Системы электрики</a></li>
+                </ul>
+            </section>
+            <section>
+                <h2>КОМПАНИЯ</h2>
+                <ul>
+                    <li><a href="#">О нас</a></li>
+                    <li><a href="#">Наши механики</a></li>
+                </ul>
+            </section>
+            <section>
+                <h2>ПОСЕТИТЕ НАШ МАГАЗИН</h2>
+                <address>
+                    г. Москва, ул. Автозаводская, д. 23, стр. 1<br>
+                    Пн - Сб: 8:00 - 18:00
+                </address>
+            </section>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Сервис AutoPro. Все права защищены.</p>
+        </div>
+    </footer>
 </body>
 </html>
