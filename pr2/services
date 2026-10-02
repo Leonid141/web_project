@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги — AutoPro Service</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">AUTOPRO <span>SERVICE</span></a>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="services.html" class="active">Услуги</a></li>
+                <li><a href="booking.html">Бронирование услуги</a></li>
+                <li><a href="orders.html">Заказы</a></li>
+                <li><a href="admin.html">Панель администратора</a></li>
+            </ul>
+            <div>
+                <a href="tel:89624253101">8-962-425-31-01</a>
+                <a href="booking.html" class="btn-primary">Записаться на приём</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Каталог услуг</h1>
+        
+        <aside>
+            <h2>Категории</h2>
+            <ul>
+                <li><a href="#" class="active">Все категории <span>24</span></a></li>
+                <li><a href="#">Диагностика двигателя <span>6</span></a></li>
+                <li><a href="#">Коробка передач <span>3</span></a></li>
+                <li><a href="#">Тормоза и роторы <span>4</span></a></li>
+                <li><a href="#">Шины и регулировка <span>5</span></a></li>
+                <li><a href="#">Кузов и структура <span>3</span></a></li>
+                <li><a href="#">Системы электрики <span>3</span></a></li>
+            </ul>
+        </aside>
+
+        <section class="services-list">
+            <h2>Список услуг</h2>
+            
+            <form class="search-sort">
+                <label for="service-search">Поиск услуги для ремонта автомобиля...</label>
+                <input type="search" id="service-search" name="search">
+                
+                <label for="sort">Сортировать по:</label>
+                <select id="sort" name="sort">
+                    <option value="popular">Популярность</option>
+                    <option value="price-asc">Цена: по возрастанию</option>
+                    <option value="price-desc">Цена: по убыванию</option>
+                    <option value="duration">Длительность</option>
+                </select>
+            </form>
+
+            <article class="service-card">
+                <p class="category">ДИАГНОСТИКА ДВИГАТЕЛЯ</p>
+                <p class="duration">45 минут</p>
+                <h3>Компьютерное диагностическое сканирование</h3>
+                <p>Полное электронное сканирование автомобильных систем с анализом показаний ошибок.</p>
+                <p class="price-label">ОРИЕНТИРОВОЧНАЯ ЦЕНА</p>
+                <p class="price"><strong>4000 - 6000 ₽</strong></p>
+                <a href="booking.html">Забронировать</a>
+            </article>
+
+            <article class="service-card">
+                <p class="category">ТОРМОЗА И РОТОРЫ</p>
+                <p class="duration">1.5 часа</p>
+                <h3>Замена передних тормозных колодок</h3>
+                <p>Новые керамические тормозные колодки премиум-класса с системой очистки суппортов.</p>
+                <p class="price-label">ОРИЕНТИРОВОЧНАЯ ЦЕНА</p>
+                <p class="price"><strong>6500 - 10000 ₽</strong></p>
+                <a href="booking.html">Забронировать</a>
+            </article>
+
+            <article class="service-card">
+                <p class="category">ШИНЫ И РЕГУЛИРОВКА</p>
+                <p class="duration">1 час</p>
+                <h3>Лазерная регулировка с 4 колесами</h3>
+                <p>Точная оптическая калибровка схождения колеса, ролика и развала.</p>
+                <p class="price-label">ОРИЕНТИРОВОЧНАЯ ЦЕНА</p>
+                <p class="price"><strong>5000 - 7500 ₽</strong></p>
+                <a href="booking.html">Забронировать</a>
+            </article>
+
+            <article class="service-card">
+                <p class="category">ДИАГНОСТИКА ДВИГАТЕЛЯ</p>
+                <p class="duration">30 минут</p>
+                <h3>Промывка и замена синтетического масла</h3>
+                <p>Замена масляного фильтра и обновление масла премиум-класса с общей проверкой уровня.</p>
+                <p class="price-label">ОРИЕНТИРОВОЧНАЯ ЦЕНА</p>
+                <p class="price"><strong>3500 - 6500 ₽</strong></p>
+                <a href="booking.html">Забронировать</a>
+            </article>
+
+            <article class="service-card">
+                <p class="category">СИСТЕМЫ ЭЛЕКТРИКИ</p>
+                <p class="duration">45 минут</p>
+                <h3>Диагностика и установка аккумулятора</h3>
+                <p>Нагрузочное испытание существующего автомобильного аккумулятора и очистка клемм, установка нового.</p>
+                <p class="price-label">ОРИЕНТИРОВОЧНАЯ ЦЕНА</p>
+                <p class="price"><strong>7500 - 12000 ₽</strong></p>
+                <a href="booking.html">Забронировать</a>
+            </article>
+
+            <article class="service-card">
+                <p class="category">СИСТЕМЫ ЭЛЕКТРИКИ</p>
+                <p class="duration">1 час</p>
+                <h3>Заправка газом кондиционера</h3>
+                <p>Удаление оставшейся влаги из системы и точная заправка хладагентом.</p>
+                <p class="price-label">ОРИЕНТИРОВОЧНАЯ ЦЕНА</p>
+                <p class="price"><strong>5500 - 9000 ₽</strong></p>
+                <a href="booking.html">Забронировать</a>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <section>
+                <h2>AUTOPRO SERVICE</h2>
+                <p>Профессиональная диагностика, ремонт и регулярное техническое обслуживание. Обеспечение потребностей вашего автомобиля с абсолютной прозрачностью и соблюдением высоких современных стандартов.</p>
+            </section>
+            <section>
+                <h2>УСЛУГИ</h2>
+                <ul>
+                    <li><a href="#">Диагностика моторного масла</a></li>
+                    <li><a href="#">Замена тормозных колодок</a></li>
+                    <li><a href="#">Регулировка положения колёс и шин</a></li>
+                    <li><a href="#">Системы электрики</a></li>
+                </ul>
+            </section>
+            <section>
+                <h2>КОМПАНИЯ</h2>
+                <ul>
+                    <li><a href="#">О нас</a></li>
+                    <li><a href="#">Наши механики</a></li>
+                </ul>
+            </section>
+            <section>
+                <h2>ПОСЕТИТЕ НАШ МАГАЗИН</h2>
+                <address>
+                    г. Москва, ул. Автозаводская, д. 23, стр. 1<br>
+                    Пн - Сб: 8:00 - 18:00
+                </address>
+            </section>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Сервис AutoPro. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>
