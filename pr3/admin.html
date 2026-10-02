@@ -44,14 +44,18 @@
 
         <main class="admin-content">
             <header class="admin-header">
-                <div>
+                <div class="admin-header-left">
                     <h1>Панель управления бронью</h1>
                     <p>Управляйте текущими бронированиями, назначениями и журналами расписаний.</p>
                 </div>
-                <div>
-                    <button type="button" class="btn-secondary">Просмотр списка</button>
-                    <button type="button" class="btn-secondary">Просмотр календаря</button>
-                    <a href="booking.html" class="btn-primary">Новое бронирование</a>
+                <div class="admin-header-right">
+                    <div class="view-toggle">
+                        <button type="button" class="toggle-btn active">Просмотр списка</button>
+                        <button type="button" class="toggle-btn">Просмотр календаря</button>
+                    </div>
+                    <a href="booking.html" class="btn-primary">
+                        <span class="btn-icon">+</span> Новое бронирование
+                    </a>
                 </div>
             </header>
 
