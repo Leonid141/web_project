@@ -1398,11 +1398,10 @@ header nav a[href^="tel"] {
 .auth-page {
     min-height: calc(100vh - 72px - 300px);
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     justify-content: center;
-    padding: 2rem;
-    background: linear-gradient(rgba(11, 17, 32, 0.85), rgba(11, 17, 32, 0.85)),
-                url('../images/hero-bg.jpg') center/cover no-repeat;
+    padding: 3rem 2rem;
+    background: linear-gradient(rgba(11, 17, 32, 0.85), rgba(11, 17, 32, 0.85));
     background-color: var(--color-dark);
 }
 
@@ -1432,6 +1431,8 @@ header nav a[href^="tel"] {
 
 .auth-tabs {
     margin-bottom: 1.5rem;
+    display: flex;
+    justify-content: center;
 }
 
 .auth-tabs ul {
@@ -1439,6 +1440,8 @@ header nav a[href^="tel"] {
     background: var(--color-bg);
     border-radius: var(--radius);
     padding: 0.25rem;
+    width: 100%;
+    max-width: 400px;
 }
 
 .auth-tabs li {
