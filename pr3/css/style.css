@@ -1529,7 +1529,7 @@ header nav a[href^="tel"] {
 .auth-form form {
     display: flex;
     flex-direction: column;
-    gap: 1.5rem;
+    gap: 2rem;
 }
 
 .auth-form label {
