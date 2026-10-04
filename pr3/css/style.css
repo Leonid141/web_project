@@ -1837,3 +1837,10 @@ footer .footer-grid h2 {
     flex-shrink: 0;
     font-size: 1.25rem;
 }
+
+.section-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-dark-secondary);
+    margin-bottom: 1.5rem;
+}
