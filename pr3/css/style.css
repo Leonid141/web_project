@@ -99,7 +99,8 @@ button {
     border: none;
     cursor: pointer;
     transition: background-color 0.2s;
-    width: 100%;
+    width: auto;
+    white-space: nowrap;
 }
 
 .btn-primary:hover {
@@ -1024,6 +1025,14 @@ header nav a[href^="tel"] {
     display: flex;
     gap: 1rem;
     flex-wrap: wrap;
+}
+
+.page-header > div:last-child .btn-primary {
+    width: auto;
+}
+
+.page-header > div:last-child .btn-secondary {
+    width: auto;
 }
 
 .orders-layout {
