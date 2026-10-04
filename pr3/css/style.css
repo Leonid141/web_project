@@ -1520,7 +1520,7 @@ header nav a[href^="tel"] {
 .auth-form form {
     display: flex;
     flex-direction: column;
-    gap: 1rem;
+    gap: 1.5rem;
 }
 
 .auth-form label {
@@ -1865,12 +1865,4 @@ footer .footer-grid h2 {
     font-weight: 700;
     color: var(--color-dark-secondary);
     margin-bottom: 1.5rem;
-}
-
-.auth-form form > div {
-    margin-bottom: 1.25rem;
-}
-
-.auth-form form > div:last-child {
-    margin-bottom: 0;
 }
