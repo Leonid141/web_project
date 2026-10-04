@@ -1242,7 +1242,13 @@ header nav a[href^="tel"] {
     display: flex;
     align-items: center;
     gap: 1rem;
-    flex-wrap: wrap;
+    flex-wrap: nowwrap;
+}
+
+.admin-header-right .btn-primary {
+    width: auto;
+    white-space: nowrap;
+    flex-shrink: 0; 
 }
 
 .view-toggle {
