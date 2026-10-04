@@ -1267,7 +1267,7 @@ header nav a[href^="tel"] {
     display: flex;
     align-items: center;
     gap: 1rem;
-    flex-wrap: nowwrap;
+    flex-wrap: nowrap;
 }
 
 .admin-header-right .btn-primary {
