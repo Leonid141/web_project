@@ -599,6 +599,14 @@ header nav a[href^="tel"] {
     gap: 1rem;
 }
 
+.catalog-card-footer .price {
+    white-space: nowrap;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--color-dark-secondary);
+    flex-shrink: 0; 
+}
+
 .catalog-card .price-label {
     font-size: 0.7rem;
     color: var(--color-text-gray);
@@ -611,6 +619,14 @@ header nav a[href^="tel"] {
     font-size: 1.25rem;
     font-weight: 700;
     color: var(--color-dark-secondary);
+}
+
+.catalog-card-footer .btn-primary {
+    width: auto;
+    padding: 0.6rem 1.25rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+    min-width: 140px;
 }
 
 .catalog-card .btn-primary {
