@@ -447,9 +447,6 @@ header nav a[href^="tel"] {
     line-height: 1.6;
 }
 
-/* ============================================
-   4. КАТАЛОГ УСЛУГ (services.html)
-   ============================================ */
 .services-page {
     max-width: var(--container-max);
     margin: 0 auto;
@@ -657,7 +654,7 @@ header nav a[href^="tel"] {
     background: var(--color-white);
     border: 1px solid var(--color-border);
     border-radius: var(--radius-lg);
-    padding: 1.25rem 2rem;
+    padding: 1.5rem 2rem;
     margin-bottom: 2rem;
 }
 
@@ -668,6 +665,8 @@ header nav a[href^="tel"] {
     gap: 0;
     list-style: none;
     flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
 }
 
 .stepper li {
@@ -696,8 +695,9 @@ header nav a[href^="tel"] {
 
 .stepper li .step-arrow {
     color: var(--color-text-gray);
-    margin-left: 0.5rem;
-    font-size: var(--font-size-small);
+    margin: 0 1.5rem;  
+    font-size: var(--font-size-base);
+    opacity: 0.5;
 }
 
 .stepper li.completed .step-icon {
