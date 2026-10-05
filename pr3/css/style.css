@@ -85,6 +85,9 @@ button {
     padding: 0 2rem;
 }
 
+/* ============================================
+   КНОПКИ
+   ============================================ */
 .btn-primary {
     display: inline-flex;
     align-items: center;
@@ -119,11 +122,19 @@ button {
     border: 1px solid var(--color-border);
     cursor: pointer;
     transition: all 0.2s;
+    width: auto;
+    white-space: nowrap;
 }
 
 .btn-secondary:hover {
     border-color: var(--color-primary);
     color: var(--color-primary);
+}
+
+.btn-icon {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-right: 0.25rem;
 }
 
 .subtitle {
@@ -139,6 +150,16 @@ button {
     text-align: center;
 }
 
+.section-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-dark-secondary);
+    margin-bottom: 1.5rem;
+}
+
+/* ============================================
+   HEADER / НАВИГАЦИЯ
+   ============================================ */
 header {
     background-color: var(--color-dark);
     color: var(--color-white);
@@ -214,6 +235,9 @@ header nav a[href^="tel"] {
     gap: 0.5rem;
 }
 
+/* ============================================
+   ГЛАВНАЯ СТРАНИЦА — HERO
+   ============================================ */
 .hero {
     background: linear-gradient(rgba(11, 17, 32, 0.75), rgba(11, 17, 32, 0.75)),
                 url('../images/hero-bg.jpg') center/cover no-repeat;
@@ -263,10 +287,11 @@ header nav a[href^="tel"] {
     gap: 0.5rem;
 }
 
-.search-form > img {
+.search-form .search-icon {
     margin-left: 1rem;
     opacity: 0.5;
     flex-shrink: 0;
+    font-size: 1.25rem;
 }
 
 .search-form label.visually-hidden {
@@ -309,6 +334,9 @@ header nav a[href^="tel"] {
     background-color: var(--color-primary-hover);
 }
 
+/* ============================================
+   УСЛУГИ НА ГЛАВНОЙ
+   ============================================ */
 .services {
     background-color: var(--color-bg);
     padding: var(--section-padding);
@@ -357,11 +385,7 @@ header nav a[href^="tel"] {
     justify-content: center;
     margin-bottom: 1.25rem;
     color: var(--color-primary);
-}
-
-.icon-circle img {
-    width: 24px;
-    height: 24px;
+    font-size: 1.5rem;
 }
 
 .service-card h3 {
@@ -406,6 +430,9 @@ header nav a[href^="tel"] {
     color: var(--color-primary-hover);
 }
 
+/* ============================================
+   КАК ЭТО РАБОТАЕТ
+   ============================================ */
 .how-it-works {
     background-color: var(--color-white);
     padding: var(--section-padding);
@@ -449,6 +476,9 @@ header nav a[href^="tel"] {
     line-height: 1.6;
 }
 
+/* ============================================
+   КАТАЛОГ УСЛУГ (services.html)
+   ============================================ */
 .services-page {
     max-width: var(--container-max);
     margin: 0 auto;
@@ -462,12 +492,6 @@ header nav a[href^="tel"] {
     color: var(--color-dark-secondary);
 }
 
-.catalog-section {
-    display: flex;
-    flex-direction: column;
-    gap: 2rem;
-}
-
 .catalog-toolbar {
     display: flex;
     justify-content: space-between;
@@ -478,6 +502,7 @@ header nav a[href^="tel"] {
     padding: 1rem 1.5rem;
     gap: 1rem;
     flex-wrap: wrap;
+    margin-bottom: 2rem;
 }
 
 .catalog-toolbar form {
@@ -571,9 +596,6 @@ header nav a[href^="tel"] {
 .catalog-card .duration {
     color: var(--color-text-gray);
     font-size: var(--font-size-xs);
-    display: flex;
-    align-items: center;
-    gap: 0.25rem;
 }
 
 .catalog-card h3 {
@@ -600,15 +622,7 @@ header nav a[href^="tel"] {
     gap: 1rem;
 }
 
-.catalog-card-footer .price {
-    white-space: nowrap;
-    font-size: 1.25rem;
-    font-weight: 700;
-    color: var(--color-dark-secondary);
-    flex-shrink: 0; 
-}
-
-.catalog-card .price-label {
+.catalog-card-footer .price-label {
     font-size: 0.7rem;
     color: var(--color-text-gray);
     text-transform: uppercase;
@@ -616,10 +630,12 @@ header nav a[href^="tel"] {
     margin-bottom: 0.25rem;
 }
 
-.catalog-card .price {
+.catalog-card-footer .price {
+    white-space: nowrap;
     font-size: 1.25rem;
     font-weight: 700;
     color: var(--color-dark-secondary);
+    flex-shrink: 0;
 }
 
 .catalog-card-footer .btn-primary {
@@ -630,38 +646,9 @@ header nav a[href^="tel"] {
     min-width: 140px;
 }
 
-.catalog-card .btn-primary {
-    padding: 0.6rem 1.25rem;
-    font-size: var(--font-size-small);
-    white-space: nowrap;
-}
-
-@media (max-width: 1024px) {
-    .catalog-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (max-width: 768px) {
-    .catalog-grid {
-        grid-template-columns: 1fr;
-    }
-    
-    .catalog-toolbar {
-        flex-direction: column;
-        align-items: stretch;
-    }
-    
-    .catalog-toolbar form {
-        flex-direction: column;
-        align-items: stretch;
-    }
-    
-    .sort-wrapper {
-        justify-content: space-between;
-    }
-}
-
+/* ============================================
+   БРОНИРОВАНИЕ (booking.html)
+   ============================================ */
 .booking-page {
     max-width: var(--container-max);
     margin: 0 auto;
@@ -713,7 +700,7 @@ header nav a[href^="tel"] {
 
 .stepper li .step-arrow {
     color: var(--color-text-gray);
-    margin: 0 1.5rem;  
+    margin: 0 1.5rem;
     font-size: var(--font-size-base);
     opacity: 0.5;
 }
@@ -749,18 +736,6 @@ header nav a[href^="tel"] {
 
 .stepper li:last-child .step-arrow {
     display: none;
-}
-
-@media (max-width: 768px) {
-    .stepper ol {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 1rem;
-    }
-    
-    .stepper li .step-arrow {
-        display: none;
-    }
 }
 
 .booking-page > h1 {
@@ -986,6 +961,9 @@ header nav a[href^="tel"] {
     color: var(--color-primary);
 }
 
+/* ============================================
+   ЗАКАЗЫ (orders.html)
+   ============================================ */
 .orders-page {
     max-width: var(--container-max);
     margin: 0 auto;
@@ -1027,10 +1005,7 @@ header nav a[href^="tel"] {
     flex-wrap: wrap;
 }
 
-.page-header > div:last-child .btn-primary {
-    width: auto;
-}
-
+.page-header > div:last-child .btn-primary,
 .page-header > div:last-child .btn-secondary {
     width: auto;
 }
@@ -1179,6 +1154,9 @@ header nav a[href^="tel"] {
     color: var(--color-text);
 }
 
+/* ============================================
+   ПАНЕЛЬ АДМИНИСТРАТОРА (admin.html)
+   ============================================ */
 .admin-page {
     display: grid;
     grid-template-columns: 240px 1fr;
@@ -1273,7 +1251,11 @@ header nav a[href^="tel"] {
 .admin-header-right .btn-primary {
     width: auto;
     white-space: nowrap;
-    flex-shrink: 0; 
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
 }
 
 .view-toggle {
@@ -1308,30 +1290,11 @@ header nav a[href^="tel"] {
     color: var(--color-text);
 }
 
-.admin-header-right .btn-primary {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    padding: 0.75rem 1.5rem;
-}
-
-.btn-icon {
-    font-size: 1.2rem;
-    font-weight: 700;
-}
-
 .stats-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 1.5rem;
     margin-bottom: 2rem;
-}
-
-.stats-grid > h2 {
-    font-size: 1.5rem;
-    font-weight: 700;
-    color: var(--color-dark-secondary);
-    margin-bottom: 1.5rem;
 }
 
 .stat-card {
@@ -1434,6 +1397,9 @@ header nav a[href^="tel"] {
     border-bottom: none;
 }
 
+/* ============================================
+   АВТОРИЗАЦИЯ / РЕГИСТРАЦИЯ
+   ============================================ */
 .auth-page {
     flex: 1;
     display: flex;
@@ -1509,23 +1475,6 @@ header nav a[href^="tel"] {
     color: var(--color-text);
 }
 
-.consent {
-    margin: 1rem 0;
-}
-
-.consent label {
-    display: flex;
-    align-items: flex-start;
-    gap: 0.5rem;
-    font-size: var(--font-size-small);
-    color: var(--color-text-gray);
-    cursor: pointer;
-}
-
-.consent input[type="checkbox"] {
-    margin-top: 0.2rem;
-}
-
 .auth-form form {
     display: flex;
     flex-direction: column;
@@ -1556,31 +1505,6 @@ header nav a[href^="tel"] {
 
 .auth-form input:focus {
     border-color: var(--color-primary);
-}
-
-.password-wrapper {
-    position: relative;
-}
-
-.password-wrapper input {
-    padding-right: 3rem;
-}
-
-.toggle-password {
-    position: absolute;
-    right: 12px;
-    top: 50%;
-    transform: translateY(-50%);
-    background: none;
-    border: none;
-    cursor: pointer;
-    font-size: 1.25rem;
-    color: var(--color-text-gray);
-    padding: 4px;
-}
-
-.toggle-password:hover {
-    color: var(--color-primary);
 }
 
 .auth-form .form-options {
@@ -1634,6 +1558,26 @@ header nav a[href^="tel"] {
     cursor: pointer;
 }
 
+.consent {
+    margin: 1rem 0;
+}
+
+.consent label {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    font-size: var(--font-size-small);
+    color: var(--color-text-gray);
+    cursor: pointer;
+}
+
+.consent input[type="checkbox"] {
+    margin-top: 0.2rem;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
 footer {
     background-color: var(--color-dark);
     color: var(--color-white);
@@ -1649,15 +1593,6 @@ footer {
     gap: 3rem;
 }
 
-footer section h2 {
-    color: var(--color-white);
-    font-size: 0.85rem;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    margin-bottom: 1.25rem;
-}
-
 .footer-logo {
     display: flex;
     align-items: center;
@@ -1667,34 +1602,44 @@ footer section h2 {
     margin-bottom: 1rem;
 }
 
-footer section > p {
+.footer-grid h2 {
+    color: #FFFFFF;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 1.25rem;
+}
+
+.footer-grid > div > p,
+.footer-grid ul a,
+.footer-grid address {
     color: #94A3B8;
     font-size: var(--font-size-small);
+}
+
+.footer-grid > div > p {
     line-height: 1.6;
 }
 
-footer ul {
+.footer-grid ul {
     list-style: none;
 }
 
-footer ul li {
+.footer-grid ul li {
     margin-bottom: 0.75rem;
 }
 
-footer ul a {
-    color: #94A3B8;
-    font-size: var(--font-size-small);
+.footer-grid ul a {
     transition: color 0.2s;
 }
 
-footer ul a:hover {
+.footer-grid ul a:hover {
     color: var(--color-primary);
 }
 
-footer address {
+.footer-grid address {
     font-style: normal;
-    color: #94A3B8;
-    font-size: var(--font-size-small);
     line-height: 1.8;
 }
 
@@ -1710,11 +1655,11 @@ footer address {
     font-size: var(--font-size-xs);
 }
 
+/* ============================================
+   АДАПТИВНОСТЬ
+   ============================================ */
 @media (max-width: 1024px) {
-    .services-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
+    .services-grid,
     .catalog-grid {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -1790,12 +1735,7 @@ footer address {
     }
 
     .services-page {
-        grid-template-columns: 1fr;
         padding: 2rem 1rem;
-    }
-
-    .categories-sidebar {
-        position: static;
     }
 
     .date-picker {
@@ -1826,6 +1766,30 @@ footer address {
     .auth-form {
         padding: 1.5rem;
     }
+
+    .catalog-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .catalog-toolbar form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .sort-wrapper {
+        justify-content: space-between;
+    }
+
+    .stepper ol {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .stepper li .step-arrow {
+        display: none;
+    }
 }
 
 @media (max-width: 480px) {
@@ -1837,41 +1801,7 @@ footer address {
         font-size: 1.75rem;
     }
 
-    .stepper ol {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 0.75rem;
-    }
-
     .booking-page > h1 {
         font-size: 1.75rem;
     }
-}
-
-footer .footer-grid > div > p,
-footer .footer-grid ul a,
-footer .footer-grid address {
-    color: #94A3B8 !important;
-}
-
-footer .footer-grid h2 {
-    color: #FFFFFF !important;
-}
-
-.footer-bottom p {
-    color: #64748B !important;
-}
-
-.search-form .search-icon {
-    margin-left: 1rem;
-    opacity: 0.5;
-    flex-shrink: 0;
-    font-size: 1.25rem;
-}
-
-.section-title {
-    font-size: 1.5rem;
-    font-weight: 700;
-    color: var(--color-dark-secondary);
-    margin-bottom: 1.5rem;
 }
