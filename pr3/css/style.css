@@ -1596,7 +1596,7 @@ footer {
     max-width: var(--container-max);
     margin: 0 auto;
     display: grid;
-    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    grid-template-columns: 2fr 1fr 1.5fr;
     gap: 3rem;
 }
 
