@@ -1,0 +1,360 @@
+/* ============================================
+   ПЕРЕМЕННЫЕ — переопределяем Bootstrap
+   ============================================ */
+:root {
+    --bs-primary: #F97316;
+    --bs-primary-rgb: 249, 115, 22;
+    --bs-body-font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --bs-body-bg: #F8FAFC;
+    --bs-body-color: #1E293B;
+}
+
+/* ============================================
+   БАЗОВЫЕ СТИЛИ
+   ============================================ */
+body {
+    font-family: var(--bs-body-font-family);
+    background-color: var(--bs-body-bg);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* ============================================
+   ЦВЕТА БРЕНДА
+   ============================================ */
+.brand-orange { color: #F97316 !important; }
+.brand-dark { color: #0B1120 !important; }
+.bg-brand-dark { background-color: #0B1120 !important; }
+.bg-brand-orange { background-color: #F97316 !important; }
+
+/* ============================================
+   КНОПКИ
+   ============================================ */
+.btn-primary {
+    background-color: #F97316 !important;
+    border-color: #F97316 !important;
+}
+
+.btn-primary:hover {
+    background-color: #EA580C !important;
+    border-color: #EA580C !important;
+}
+
+/* ============================================
+   HEADER / NAVBAR
+   ============================================ */
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.25rem;
+}
+
+.navbar-dark .nav-link {
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.navbar-dark .nav-link.active {
+    color: #F97316 !important;
+}
+
+/* ============================================
+   HERO СЕКЦИЯ
+   ============================================ */
+.hero-section {
+    background: linear-gradient(rgba(11, 17, 32, 0.75), rgba(11, 17, 32, 0.75)),
+                url('images/hero-bg.jpg') center/cover no-repeat;
+    background-color: #0F172A;
+    color: white;
+    padding: 6rem 0 5rem;
+}
+
+.hero-section .badge-custom {
+    display: inline-block;
+    border: 1px solid #F97316;
+    color: #F97316;
+    padding: 0.5rem 1.25rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+}
+
+.hero-section h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1.15;
+    max-width: 900px;
+    margin: 0 auto 1.5rem;
+}
+
+.hero-section > p {
+    max-width: 700px;
+    margin: 0 auto 2.5rem;
+    color: #CBD5E1;
+    font-size: 1.125rem;
+}
+
+/* ============================================
+   КАРТОЧКИ УСЛУГ
+   ============================================ */
+.service-card {
+    transition: transform 0.2s, box-shadow 0.2s;
+    height: 100%;
+}
+
+.service-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.icon-circle {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: #FFF7ED;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #F97316;
+    font-size: 1.5rem;
+}
+
+/* ============================================
+   STEPPER (бронирование)
+   ============================================ */
+.stepper-wrapper {
+    background: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 1.5rem 2rem;
+    margin-bottom: 2rem;
+}
+
+.stepper-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    flex-wrap: wrap;
+    gap: 0;
+}
+
+.stepper-list li {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: #64748B;
+    font-size: 0.875rem;
+}
+
+.step-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.step-arrow {
+    color: #64748B;
+    margin: 0 1.5rem;
+    font-size: 1rem;
+    opacity: 0.5;
+}
+
+.step-completed .step-icon {
+    background: #D1FAE5;
+    color: #065F46;
+}
+
+.step-active .step-icon {
+    background: #F97316;
+    color: white;
+}
+
+.step-active .step-label {
+    color: #0F172A;
+    font-weight: 600;
+}
+
+.step-pending .step-icon {
+    background: #F8FAFC;
+    color: #64748B;
+    border: 1px solid #E2E8F0;
+}
+
+/* ============================================
+   КАТАЛОГ УСЛУГ
+   ============================================ */
+.catalog-card {
+    transition: box-shadow 0.2s;
+    height: 100%;
+}
+
+.catalog-card:hover {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+}
+
+.category-badge {
+    color: #F97316;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    background: #FFF7ED;
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+}
+
+/* ============================================
+   АДМИНКА
+   ============================================ */
+.admin-sidebar {
+    background-color: #0B1120;
+    min-height: calc(100vh - 56px);
+}
+
+.admin-sidebar .nav-link {
+    color: #94A3B8;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    font-size: 0.875rem;
+}
+
+.admin-sidebar .nav-link:hover {
+    background: rgba(255, 255, 255, 0.05);
+    color: white;
+}
+
+.admin-sidebar .nav-link.active {
+    background: #F97316;
+    color: white;
+}
+
+.stat-card {
+    background: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 1.5rem;
+}
+
+.stat-value {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #0F172A;
+}
+
+.stat-change {
+    font-size: 0.75rem;
+    color: #F97316;
+    font-weight: 600;
+}
+
+/* ============================================
+   АВТОРИЗАЦИЯ
+   ============================================ */
+.auth-page {
+    background-color: #0B1120;
+    flex: 1;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 4rem 2rem;
+}
+
+.auth-form {
+    background: white;
+    border-radius: 12px;
+    padding: 2.5rem;
+    max-width: 440px;
+    width: 100%;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.auth-tabs {
+    background: #F8FAFC;
+    border-radius: 8px;
+    padding: 0.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.auth-tabs .nav-link {
+    color: #64748B;
+    font-weight: 600;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.auth-tabs .nav-link.active {
+    background: white;
+    color: #0F172A;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+footer {
+    background-color: #0B1120;
+    color: white;
+    padding: 4rem 0 1.5rem;
+    margin-top: auto;
+}
+
+footer h2, footer h3 {
+    color: white;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 1.25rem;
+}
+
+footer p, footer a, footer address {
+    color: #94A3B8;
+    font-size: 0.875rem;
+}
+
+footer a:hover {
+    color: #F97316;
+}
+
+.footer-bottom {
+    border-top: 1px solid #1E293B;
+    padding-top: 1.5rem;
+    margin-top: 3rem;
+}
+
+.footer-bottom p {
+    color: #64748B;
+    font-size: 0.75rem;
+}
+
+/* ============================================
+   АДАПТИВНОСТЬ
+   ============================================ */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+    
+    .hero-section {
+        padding: 3rem 0;
+    }
+    
+    .auth-form {
+        padding: 1.5rem;
+    }
+}
