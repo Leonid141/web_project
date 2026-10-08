@@ -353,7 +353,40 @@ footer a:hover {
     .hero-section {
         padding: 3rem 0;
     }
-    
+    /* ============================================
+   БРЕНДОВЫЕ ЦВЕТА (единый оранжевый #F97316)
+   ============================================ */
+.text-brand {
+    color: #F97316 !important;
+}
+
+.bg-brand {
+    background-color: #F97316 !important;
+}
+
+.border-brand {
+    border-color: #F97316 !important;
+}
+
+/* Переопределение кнопок */
+.btn-primary {
+    background-color: #F97316 !important;
+    border-color: #F97316 !important;
+    color: white !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+    background-color: #EA580C !important;
+    border-color: #EA580C !important;
+    color: white !important;
+}
+
+/* Ссылки бренда */
+a.text-brand:hover {
+    color: #EA580C !important;
+}
     .auth-form {
         padding: 1.5rem;
     }
