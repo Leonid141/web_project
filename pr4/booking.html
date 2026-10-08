@@ -4,174 +4,223 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Бронирование услуги — AutoPro Service</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/bootstrap.css">
 </head>
 <body>
-    <header>
-        <nav>
-            <a href="main.html" class="logo">
-                ⚙️ AUTOPRO <span>SERVICE</span>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="main.html">
+                ⚙️ AUTOPRO <span class="text-warning">SERVICE</span>
             </a>
-            <ul>
-                <li><a href="main.html">Главная</a></li>
-                <li><a href="services.html">Услуги</a></li>
-                <li><a href="booking.html" class="active">Бронирование услуги</a></li>
-                <li><a href="orders.html">Заказы</a></li>
-                <li><a href="admin.html">Панель администратора</a></li>
-            </ul>
-            <div>
-                <a href="tel:89624253101">
-                    📞 8-962-425-31-01
-                </a>
-                <a href="login.html">Войти</a>
-                <a href="booking.html" class="btn-primary">Записаться на приём</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="main.html">Главная</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Услуги</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="booking.html">Бронирование услуги</a></li>
+                    <li class="nav-item"><a class="nav-link" href="orders.html">Заказы</a></li>
+                    <li class="nav-item"><a class="nav-link" href="admin.html">Панель администратора</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-3">
+                    <a href="tel:89624253101" class="text-white text-decoration-none">📞 8-962-425-31-01</a>
+                    <a href="login.html" class="text-white text-decoration-none">Войти</a>
+                    <a href="booking.html" class="btn btn-primary">Записаться на приём</a>
+                </div>
             </div>
-        </nav>
-    </header>
+        </div>
+    </nav>
 
-    <main class="booking-page">
-        <nav class="stepper">
-            <ol>
-                <li class="completed">
-                    <span class="step-icon">✓</span>
-                    <span class="step-label">Выберите услугу</span>
-                    <span class="step-arrow">→</span>
-                </li>
-                <li class="active">
-                    <span class="step-icon">2</span>
-                    <span class="step-label"><strong>Выберите время</strong></span>
-                    <span class="step-arrow">→</span>
-                </li>
-                <li>
-                    <span class="step-icon">3</span>
-                    <span class="step-label">Информация об авто</span>
-                    <span class="step-arrow">→</span>
-                </li>
-                <li>
-                    <span class="step-icon">4</span>
-                    <span class="step-label">Подтверждение</span>
-                </li>
-            </ol>
-        </nav>
+    <main class="booking-page py-5">
+        <div class="container">
+            <nav class="stepper bg-white border rounded-3 p-4 mb-4">
+                <ol class="d-flex justify-content-center align-items-center flex-wrap list-unstyled mb-0 p-0">
+                    <li class="d-flex align-items-center gap-2 text-muted small">
+                        <span class="step-icon d-inline-flex align-items-center justify-content-center rounded-circle fw-semibold" 
+                              style="width: 28px; height: 28px; background: #D1FAE5; color: #065F46;">✓</span>
+                        <span class="step-label">Выберите услугу</span>
+                        <span class="step-arrow mx-3 opacity-50">→</span>
+                    </li>
+                    <li class="d-flex align-items-center gap-2 small">
+                        <span class="step-icon d-inline-flex align-items-center justify-content-center rounded-circle fw-semibold text-white" 
+                              style="width: 28px; height: 28px; background: var(--bs-primary, #F97316);">2</span>
+                        <span class="step-label fw-bold text-dark">Выберите время</span>
+                        <span class="step-arrow mx-3 opacity-50">→</span>
+                    </li>
+                    <li class="d-flex align-items-center gap-2 text-muted small">
+                        <span class="step-icon d-inline-flex align-items-center justify-content-center rounded-circle fw-semibold" 
+                              style="width: 28px; height: 28px; background: #F8FAFC; color: #64748B; border: 1px solid #E2E8F0;">3</span>
+                        <span class="step-label">Информация об авто</span>
+                        <span class="step-arrow mx-3 opacity-50">→</span>
+                    </li>
+                    <li class="d-flex align-items-center gap-2 text-muted small">
+                        <span class="step-icon d-inline-flex align-items-center justify-content-center rounded-circle fw-semibold" 
+                              style="width: 28px; height: 28px; background: #F8FAFC; color: #64748B; border: 1px solid #E2E8F0;">4</span>
+                        <span class="step-label">Подтверждение</span>
+                    </li>
+                </ol>
+            </nav>
 
-        <h1>Бронирование услуги</h1>
+            <h1 class="text-center fw-bold mb-5">Бронирование услуги</h1>
 
-        <div class="booking-layout">
-            <div class="booking-form">
-                <section class="datetime-selection">
-                    <h2>Шаг 2: Выберите дату и время</h2>
-                    
-                    <div class="date-picker">
-                        <button type="button">Пн 15</button>
-                        <button type="button">Вт 16</button>
-                        <button type="button" class="active">Ср 17</button>
-                        <button type="button">Чт 18</button>
-                        <button type="button">Пт 19</button>
-                        <button type="button">Сб 20</button>
-                    </div>
-
-                    <p>Свободные места на Ср, 17 июня</p>
-                    <div class="time-slots">
-                        <button type="button">08:00</button>
-                        <button type="button" class="active">09:30</button>
-                        <button type="button">11:00</button>
-                        <button type="button">13:30</button>
-                        <button type="button">15:00</button>
-                        <button type="button">16:30</button>
-                    </div>
-                </section>
-
-                <section class="vehicle-info">
-                    <h2>Шаг 3: Информация о транспортном средстве</h2>
-                    <form action="#" method="post">
-                        <div class="form-grid">
-                            <div>
-                                <label for="car-brand">МАРКА АВТОМОБИЛЯ</label>
-                                <input type="text" id="car-brand" name="car-brand" value="Toyota">
+            <div class="row g-4">
+                <div class="col-lg-8">
+                    <section class="card mb-4">
+                        <div class="card-body">
+                            <h2 class="h4 fw-bold mb-4">Шаг 2: Выберите дату и время</h2>
+                            
+                            <div class="row g-2 mb-4">
+                                <div class="col-4 col-md-2">
+                                    <button type="button" class="btn btn-outline-secondary w-100">Пн 15</button>
+                                </div>
+                                <div class="col-4 col-md-2">
+                                    <button type="button" class="btn btn-outline-secondary w-100">Вт 16</button>
+                                </div>
+                                <div class="col-4 col-md-2">
+                                    <button type="button" class="btn btn-primary w-100">Ср 17</button>
+                                </div>
+                                <div class="col-4 col-md-2">
+                                    <button type="button" class="btn btn-outline-secondary w-100">Чт 18</button>
+                                </div>
+                                <div class="col-4 col-md-2">
+                                    <button type="button" class="btn btn-outline-secondary w-100">Пт 19</button>
+                                </div>
+                                <div class="col-4 col-md-2">
+                                    <button type="button" class="btn btn-outline-secondary w-100">Сб 20</button>
+                                </div>
                             </div>
-                            <div>
-                                <label for="car-model">МОДЕЛЬ АВТОМОБИЛЯ</label>
-                                <input type="text" id="car-model" name="car-model" value="Camry">
-                            </div>
-                            <div>
-                                <label for="car-year">ГОД</label>
-                                <input type="number" id="car-year" name="car-year" value="2019" min="1900" max="2026">
-                            </div>
-                            <div>
-                                <label for="license-plate">НОМЕРНОЙ ЗНАК</label>
-                                <input type="text" id="license-plate" name="license-plate" value="А543ВМ 197" placeholder="А 123 БВ 77">
+
+                            <p class="text-muted mb-3">Свободные места на Ср, 17 июня</p>
+                            
+                            <div class="row g-2">
+                                <div class="col-6 col-md-4">
+                                    <button type="button" class="btn btn-outline-secondary w-100">08:00</button>
+                                </div>
+                                <div class="col-6 col-md-4">
+                                    <button type="button" class="btn btn-dark w-100">09:30</button>
+                                </div>
+                                <div class="col-6 col-md-4">
+                                    <button type="button" class="btn btn-outline-secondary w-100">11:00</button>
+                                </div>
+                                <div class="col-6 col-md-4">
+                                    <button type="button" class="btn btn-outline-secondary w-100">13:30</button>
+                                </div>
+                                <div class="col-6 col-md-4">
+                                    <button type="button" class="btn btn-outline-secondary w-100">15:00</button>
+                                </div>
+                                <div class="col-6 col-md-4">
+                                    <button type="button" class="btn btn-outline-secondary w-100">16:30</button>
+                                </div>
                             </div>
                         </div>
-                    </form>
-                </section>
-            </div>
+                    </section>
 
-            <aside class="booking-summary">
-                <h2>Краткое описание бронирования</h2>
-                <div class="summary-service">
-                    <div class="icon-circle">🔧</div>
-                    <div>
-                        <p><strong>Замена тормозных колодок</strong></p>
-                        <p>Категория тормозов и роторов</p>
-                    </div>
+                    <section class="card">
+                        <div class="card-body">
+                            <h2 class="h4 fw-bold mb-4">Шаг 3: Информация о транспортном средстве</h2>
+                            <form action="#" method="post">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="car-brand" class="form-label text-uppercase small fw-bold text-muted">Марка автомобиля</label>
+                                        <input type="text" class="form-control" id="car-brand" name="car-brand" value="Toyota">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="car-model" class="form-label text-uppercase small fw-bold text-muted">Модель автомобиля</label>
+                                        <input type="text" class="form-control" id="car-model" name="car-model" value="Camry">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="car-year" class="form-label text-uppercase small fw-bold text-muted">Год</label>
+                                        <input type="number" class="form-control" id="car-year" name="car-year" value="2019" min="1900" max="2026">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="license-plate" class="form-label text-uppercase small fw-bold text-muted">Номерной знак</label>
+                                        <input type="text" class="form-control" id="license-plate" name="license-plate" value="А543ВМ 197" placeholder="А 123 БВ 77">
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </section>
                 </div>
-                <table>
-                    <tbody>
-                        <tr>
-                            <th>Дата</th>
-                            <td>Ср, 17 июня</td>
-                        </tr>
-                        <tr>
-                            <th>Выбранное время</th>
-                            <td>09:30</td>
-                        </tr>
-                        <tr>
-                            <th>Предполагаемый ремонт</th>
-                            <td>6000.00 ₽</td>
-                        </tr>
-                        <tr>
-                            <th>Плата за диагностику</th>
-                            <td>1500.00 ₽</td>
-                        </tr>
-                        <tr>
-                            <th><strong>Общий диапазон суммы</strong></th>
-                            <td><strong>7500 - 12000 ₽</strong></td>
-                        </tr>
-                    </tbody>
-                </table>
-                <button type="button" class="btn-primary">Подтвердить бронирование</button>
-                <a href="services.html">Вернуться к каталогу</a>
-            </aside>
+
+                <div class="col-lg-4">
+                    <aside class="card sticky-top" style="top: 100px;">
+                        <div class="card-body">
+                            <h2 class="h5 fw-bold mb-4">Краткое описание бронирования</h2>
+                            
+                            <div class="d-flex align-items-center gap-3 pb-3 mb-3 border-bottom">
+                                <div class="icon-circle d-flex align-items-center justify-content-center rounded-circle flex-shrink-0" 
+                                     style="width: 48px; height: 48px; background: #FFF7ED; color: #F97316;"></div>
+                                <div>
+                                    <p class="fw-bold mb-1">Замена тормозных колодок</p>
+                                    <p class="text-muted small mb-0">Категория тормозов и роторов</p>
+                                </div>
+                            </div>
+
+                            <table class="table table-borderless mb-3">
+                                <tbody>
+                                    <tr>
+                                        <th class="text-muted small fw-normal ps-0">Дата</th>
+                                        <td class="text-end pe-0">Ср, 17 июня</td>
+                                    </tr>
+                                    <tr>
+                                        <th class="text-muted small fw-normal ps-0">Выбранное время</th>
+                                        <td class="text-end pe-0">09:30</td>
+                                    </tr>
+                                    <tr>
+                                        <th class="text-muted small fw-normal ps-0">Предполагаемый ремонт</th>
+                                        <td class="text-end pe-0">6000.00 ₽</td>
+                                    </tr>
+                                    <tr>
+                                        <th class="text-muted small fw-normal ps-0">Плата за диагностику</th>
+                                        <td class="text-end pe-0">1500.00 ₽</td>
+                                    </tr>
+                                    <tr class="border-top">
+                                        <th class="fw-bold ps-0 pt-3">Общий диапазон суммы</th>
+                                        <td class="text-end pe-0 fw-bold pt-3 fs-5" style="color: #F97316;">7500 - 12000 ₽</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+
+                            <button type="button" class="btn btn-primary w-100 mb-2">Подтвердить бронирование</button>
+                            <a href="services.html" class="btn btn-outline-secondary w-100">Вернуться к каталогу</a>
+                        </div>
+                    </aside>
+                </div>
+            </div>
         </div>
     </main>
 
-    <footer>
-        <div class="footer-grid">
-            <div>
-                <div class="footer-logo">
-                    ⚙️ AUTOPRO SERVICE
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-5">
+                    <div class="footer-logo d-flex align-items-center gap-2 mb-3 fw-bold fs-5">
+                        ️⚙️ AUTOPRO SERVICE
+                    </div>
+                    <p>Профессиональная диагностика, ремонт и регулярное техническое обслуживание. Обеспечение потребностей вашего автомобиля с абсолютной прозрачностью и соблюдением высоких современных стандартов.</p>
                 </div>
-                <p>Профессиональная диагностика, ремонт и регулярное техническое обслуживание. Обеспечение потребностей вашего автомобиля с абсолютной прозрачностью и соблюдением высоких современных стандартов.</p>
+                <div class="col-lg-3">
+                    <h2 class="h6 text-uppercase fw-bold mb-3">УСЛУГИ</h2>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="services.html" class="text-decoration-none text-white-50">Диагностика моторного масла</a></li>
+                        <li class="mb-2"><a href="services.html" class="text-decoration-none text-white-50">Замена тормозных колодок</a></li>
+                        <li class="mb-2"><a href="services.html" class="text-decoration-none text-white-50">Регулировка положения колёс и шин</a></li>
+                        <li class="mb-2"><a href="services.html" class="text-decoration-none text-white-50">Системы электрики</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h2 class="h6 text-uppercase fw-bold mb-3">ПОСЕТИТЕ НАШ МАГАЗИН</h2>
+                    <address class="fst-normal text-white-50">
+                        г. Москва, ул. Автозаводская, д. 23, стр. 1<br>
+                        Пн - Сб: 8:00 - 18:00
+                    </address>
+                </div>
             </div>
-            <div>
-                <h2>УСЛУГИ</h2>
-                <ul>
-                    <li><a href="services.html">Диагностика моторного масла</a></li>
-                    <li><a href="services.html">Замена тормозных колодок</a></li>
-                    <li><a href="services.html">Регулировка положения колёс и шин</a></li>
-                    <li><a href="services.html">Системы электрики</a></li>
-                </ul>
+            <div class="footer-bottom border-top border-secondary pt-3 mt-4 text-center">
+                <p class="mb-0 text-white-50 small">&copy; 2026 Сервис AutoPro. Все права защищены.</p>
             </div>
-            <div>
-                <h2>ПОСЕТИТЕ НАШ МАГАЗИН</h2>
-                <address>
-                    г. Москва, ул. Автозаводская, д. 23, стр. 1<br>
-                    Пн - Сб: 8:00 - 18:00
-                </address>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 Сервис AutoPro. Все права защищены.</p>
         </div>
     </footer>
 </body>
