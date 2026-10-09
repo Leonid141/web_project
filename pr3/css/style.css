@@ -239,9 +239,7 @@ header nav a[href^="tel"] {
    ГЛАВНАЯ СТРАНИЦА — HERO
    ============================================ */
 .hero {
-    background: linear-gradient(rgba(11, 17, 32, 0.75), rgba(11, 17, 32, 0.75)),
-                url('../images/hero-bg.jpg') center/cover no-repeat;
-    background-color: var(--color-dark-secondary);
+    background-color: var(--color-dark);
     color: var(--color-white);
     text-align: center;
     padding: 6rem 2rem 5rem;
