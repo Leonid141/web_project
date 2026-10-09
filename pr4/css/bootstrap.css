@@ -214,20 +214,6 @@ footer {
 }
 
 /* ============================================
-   БЕЙДЖИ КАТЕГОРИЙ И СТАТУСОВ
-   ============================================ */
-.badge-category {
-    background-color: #F8FAFC !important;
-    color: #F97316 !important;
-    font-size: 0.7rem;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    padding: 0.25rem 0.75rem;
-    border-radius: 9999px;
-}
-
-/* ============================================
    АДАПТИВНОСТЬ
    ============================================ */
 @media (max-width: 768px) {
