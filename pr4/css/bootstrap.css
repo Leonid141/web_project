@@ -174,6 +174,25 @@ a.text-brand:hover {
     font-size: 1.5rem;
 }
 
+.auth-tabs .nav-link {
+    color: #64748B !important;
+    background: transparent !important;
+    font-weight: 600;
+    border-radius: 8px;
+    text-align: center;
+    transition: all 0.2s;
+}
+
+.auth-tabs .nav-link.active {
+    background: white !important;
+    color: #0F172A !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.auth-tabs .nav-link:hover:not(.active) {
+    color: #1E293B !important;
+}
+
 /* ============================================
    АДАПТИВНОСТЬ
    ============================================ */
