@@ -2,7 +2,7 @@
     --color-primary: #F97316;
     --color-primary-hover: #EA580C;
     --color-primary-light: #FFF7ED;
-    --color-dark: #0B1120;
+    --color-dark: #121214;
     --color-dark-secondary: #0F172A;
     --color-bg: #F8FAFC;
     --color-white: #FFFFFF;
@@ -1413,7 +1413,7 @@ header nav a[href^="tel"] {
     align-items: flex-start;
     justify-content: center;
     padding: 4rem 2rem;
-    background-color: var(--color-dark);
+    background-color: var(--color-white);
 }
 
 .auth-form {
@@ -1807,7 +1807,6 @@ footer {
     .hero h1 {
         font-size: 1.75rem;
     }
-
     .booking-page > h1 {
         font-size: 1.75rem;
     }
