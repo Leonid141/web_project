@@ -91,12 +91,13 @@ a.text-brand:hover {
     color: white !important;
 }
 
-.hero > p {
+.hero p {
     max-width: 700px;
     margin: 0 auto 2.5rem;
     color: #CBD5E1 !important;
     font-size: 1.125rem;
     line-height: 1.6;
+    text-align: center;
 }
 
 .hero .search-form {
