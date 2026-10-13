@@ -180,6 +180,12 @@ footer,
     background-color: #121214 !important;
 }
 
+.form-control:focus {
+    border-color: #F97316 !important;
+    box-shadow: none !important;
+    outline: none;
+}
+
 @media (max-width: 768px) {
     .hero h1 {
         font-size: 2rem;
