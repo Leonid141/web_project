@@ -85,9 +85,6 @@ button {
     padding: 0 2rem;
 }
 
-/* ============================================
-   КНОПКИ
-   ============================================ */
 .btn-primary {
     display: inline-flex;
     align-items: center;
@@ -157,9 +154,6 @@ button {
     margin-bottom: 1.5rem;
 }
 
-/* ============================================
-   HEADER / НАВИГАЦИЯ
-   ============================================ */
 header {
     background-color: var(--color-dark);
     color: var(--color-white);
@@ -235,9 +229,6 @@ header nav a[href^="tel"] {
     gap: 0.5rem;
 }
 
-/* ============================================
-   ГЛАВНАЯ СТРАНИЦА — HERO
-   ============================================ */
 .hero {
     background-color: var(--color-dark);
     color: var(--color-white);
@@ -332,9 +323,6 @@ header nav a[href^="tel"] {
     background-color: var(--color-primary-hover);
 }
 
-/* ============================================
-   УСЛУГИ НА ГЛАВНОЙ
-   ============================================ */
 .services {
     background-color: var(--color-bg);
     padding: var(--section-padding);
@@ -428,9 +416,6 @@ header nav a[href^="tel"] {
     color: var(--color-primary-hover);
 }
 
-/* ============================================
-   КАК ЭТО РАБОТАЕТ
-   ============================================ */
 .how-it-works {
     background-color: var(--color-white);
     padding: var(--section-padding);
@@ -474,9 +459,6 @@ header nav a[href^="tel"] {
     line-height: 1.6;
 }
 
-/* ============================================
-   КАТАЛОГ УСЛУГ (services.html)
-   ============================================ */
 .services-page {
     max-width: var(--container-max);
     margin: 0 auto;
@@ -651,9 +633,6 @@ header nav a[href^="tel"] {
     min-width: 140px;
 }
 
-/* ============================================
-   БРОНИРОВАНИЕ (booking.html)
-   ============================================ */
 .booking-page {
     max-width: var(--container-max);
     margin: 0 auto;
@@ -966,9 +945,6 @@ header nav a[href^="tel"] {
     color: var(--color-primary);
 }
 
-/* ============================================
-   ЗАКАЗЫ (orders.html)
-   ============================================ */
 .orders-page {
     max-width: var(--container-max);
     margin: 0 auto;
@@ -1159,9 +1135,6 @@ header nav a[href^="tel"] {
     color: var(--color-text);
 }
 
-/* ============================================
-   ПАНЕЛЬ АДМИНИСТРАТОРА (admin.html)
-   ============================================ */
 .admin-page {
     display: grid;
     grid-template-columns: 240px 1fr;
@@ -1402,9 +1375,6 @@ header nav a[href^="tel"] {
     border-bottom: none;
 }
 
-/* ============================================
-   АВТОРИЗАЦИЯ / РЕГИСТРАЦИЯ
-   ============================================ */
 .auth-page {
     flex: 1;
     display: flex;
@@ -1580,9 +1550,6 @@ header nav a[href^="tel"] {
     margin-top: 0.2rem;
 }
 
-/* ============================================
-   FOOTER
-   ============================================ */
 footer {
     background-color: var(--color-dark);
     color: var(--color-white);
@@ -1660,9 +1627,6 @@ footer {
     font-size: var(--font-size-xs);
 }
 
-/* ============================================
-   АДАПТИВНОСТЬ
-   ============================================ */
 @media (max-width: 1024px) {
     .services-grid,
     .catalog-grid {
