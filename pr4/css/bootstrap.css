@@ -185,12 +185,6 @@ footer,
     box-shadow: none !important;
     outline: none;
 }
-
-@media (max-width: 768px) {
-    .hero h1 {
-        font-size: 2rem;
-    }
-    
     .hero {
         padding: 3rem 0;
     }
