@@ -43,159 +43,34 @@
                 <div class="card mb-4" style="background-color: white;">
                     <div class="card-body">
                         <div class="row g-3 align-items-center">
-                            <div class="col-md-8">
-                                <form class="d-flex gap-2">
-                                    <input type="search" id="service-search" name="search" class="form-control" placeholder="Поиск услуги для ремонта автомобиля...">
-                                </form>
+                            <div class="col-md-5">
+                                <input type="search" id="service-search" class="form-control" placeholder="Поиск услуги для ремонта автомобиля...">
                             </div>
+                            
                             <div class="col-md-4">
-                                <div class="d-flex align-items-center gap-2">
-                                    <label for="sort" class="text-muted small mb-0 text-nowrap">Сортировать по:</label>
-                                    <select id="sort" name="sort" class="form-select">
-                                        <option value="popular">Популярность</option>
-                                        <option value="price-asc">Цена: по возрастанию</option>
-                                        <option value="price-desc">Цена: по убыванию</option>
-                                        <option value="duration">Длительность</option>
-                                    </select>
-                                </div>
+                                <select id="category-filter" class="form-select">
+                                    <option value="all">Все категории</option>
+                                    <option value="ДИАГНОСТИКА ДВИГАТЕЛЯ">Диагностика двигателя</option>
+                                    <option value="ТОРМОЗА И РОТОРЫ">Тормоза и роторы</option>
+                                    <option value="ШИНЫ И РЕГУЛИРОВКА">Шины и регулировка</option>
+                                    <option value="СИСТЕМЫ ЭЛЕКТРИКИ">Системы электрики</option>
+                                </select>
+                            </div>
+
+                            <div class="col-md-3">
+                                <select id="sort" class="form-select">
+                                    <option value="popular">Популярность</option>
+                                    <option value="price-asc">Цена: по возрастанию</option>
+                                    <option value="price-desc">Цена: по убыванию</option>
+                                    <option value="duration">Длительность</option>
+                                </select>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <div class="row g-4">
-                    <div class="col-md-6 col-lg-4">
-                        <article class="card catalog-card h-100" style="background-color: white;">
-                            <div class="card-body d-flex flex-column">
-                                <div class="d-flex justify-content-between align-items-center mb-3">
-                                    <span class="badge" style="background-color: #F1F5F9; color: #F97316;">ДИАГНОСТИКА ДВИГАТЕЛЯ</span>
-                                    <small class="text-muted">45 минут</small>
-                                </div>
-                                <h3 class="card-title h5 fw-bold">Компьютерное диагностическое сканирование</h3>
-                                <p class="card-text flex-grow-1">Полное электронное сканирование автомобильных систем с анализом показаний ошибок.</p>
-                            </div>
-                            <div class="card-footer bg-white border-top">
-                                <div class="d-flex justify-content-between align-items-center">
-                                    <div>
-                                        <p class="text-uppercase small text-muted mb-1" style="font-size: 0.7rem;">ОРИЕНТИРОВОЧНАЯ ЦЕНА</p>
-                                        <p class="fw-bold mb-0 fs-5"><strong>4000 - 6000 ₽</strong></p>
-                                    </div>
-                                    <a href="booking.html" class="btn btn-primary">Забронировать</a>
-                                </div>
-                            </div>
-                        </article>
-                    </div>
-
-                    <div class="col-md-6 col-lg-4">
-                        <article class="card catalog-card h-100" style="background-color: white;">
-                            <div class="card-body d-flex flex-column">
-                                <div class="d-flex justify-content-between align-items-center mb-3">
-                                    <span class="badge" style="background-color: #F1F5F9; color: #F97316;">ТОРМОЗА И РОТОРЫ</span>
-                                    <small class="text-muted">1.5 часа</small>
-                                </div>
-                                <h3 class="card-title h5 fw-bold">Замена передних тормозных колодок</h3>
-                                <p class="card-text flex-grow-1">Новые керамические тормозные колодки премиум-класса с системой очистки суппортов.</p>
-                            </div>
-                            <div class="card-footer bg-white border-top">
-                                <div class="d-flex justify-content-between align-items-center">
-                                    <div>
-                                        <p class="text-uppercase small text-muted mb-1" style="font-size: 0.7rem;">ОРИЕНТИРОВОЧНАЯ ЦЕНА</p>
-                                        <p class="fw-bold mb-0 fs-5"><strong>6500 - 10000 ₽</strong></p>
-                                    </div>
-                                    <a href="booking.html" class="btn btn-primary">Забронировать</a>
-                                </div>
-                            </div>
-                        </article>
-                    </div>
-
-                    <div class="col-md-6 col-lg-4">
-                        <article class="card catalog-card h-100" style="background-color: white;">
-                            <div class="card-body d-flex flex-column">
-                                <div class="d-flex justify-content-between align-items-center mb-3">
-                                    <span class="badge" style="background-color: #F1F5F9; color: #F97316;">ШИНЫ И РЕГУЛИРОВКА</span>
-                                    <small class="text-muted">1 час</small>
-                                </div>
-                                <h3 class="card-title h5 fw-bold">Лазерная регулировка с 4 колесами</h3>
-                                <p class="card-text flex-grow-1">Точная оптическая калибровка схождения колеса, ролика и развала.</p>
-                            </div>
-                            <div class="card-footer bg-white border-top">
-                                <div class="d-flex justify-content-between align-items-center">
-                                    <div>
-                                        <p class="text-uppercase small text-muted mb-1" style="font-size: 0.7rem;">ОРИЕНТИРОВОЧНАЯ ЦЕНА</p>
-                                        <p class="fw-bold mb-0 fs-5"><strong>5000 - 7500 ₽</strong></p>
-                                    </div>
-                                    <a href="booking.html" class="btn btn-primary">Забронировать</a>
-                                </div>
-                            </div>
-                        </article>
-                    </div>
-
-                    <div class="col-md-6 col-lg-4">
-                        <article class="card catalog-card h-100" style="background-color: white;">
-                            <div class="card-body d-flex flex-column">
-                                <div class="d-flex justify-content-between align-items-center mb-3">
-                                    <span class="badge" style="background-color: #F1F5F9; color: #F97316;">ДИАГНОСТИКА ДВИГАТЕЛЯ</span>
-                                    <small class="text-muted">30 минут</small>
-                                </div>
-                                <h3 class="card-title h5 fw-bold">Промывка и замена синтетического масла</h3>
-                                <p class="card-text flex-grow-1">Замена масляного фильтра и обновление масла премиум-класса с общей проверкой уровня.</p>
-                            </div>
-                            <div class="card-footer bg-white border-top">
-                                <div class="d-flex justify-content-between align-items-center">
-                                    <div>
-                                        <p class="text-uppercase small text-muted mb-1" style="font-size: 0.7rem;">ОРИЕНТИРОВОЧНАЯ ЦЕНА</p>
-                                        <p class="fw-bold mb-0 fs-5"><strong>3500 - 6500 ₽</strong></p>
-                                    </div>
-                                    <a href="booking.html" class="btn btn-primary">Забронировать</a>
-                                </div>
-                            </div>
-                        </article>
-                    </div>
-
-                    <div class="col-md-6 col-lg-4">
-                        <article class="card catalog-card h-100" style="background-color: white;">
-                            <div class="card-body d-flex flex-column">
-                                <div class="d-flex justify-content-between align-items-center mb-3">
-                                    <span class="badge" style="background-color: #F1F5F9; color: #F97316;">СИСТЕМЫ ЭЛЕКТРИКИ</span>
-                                    <small class="text-muted">45 минут</small>
-                                </div>
-                                <h3 class="card-title h5 fw-bold">Диагностика и установка аккумулятора</h3>
-                                <p class="card-text flex-grow-1">Нагрузочное испытание существующего автомобильного аккумулятора и очистка клемм, установка нового.</p>
-                            </div>
-                            <div class="card-footer bg-white border-top">
-                                <div class="d-flex justify-content-between align-items-center">
-                                    <div>
-                                        <p class="text-uppercase small text-muted mb-1" style="font-size: 0.7rem;">ОРИЕНТИРОВОЧНАЯ ЦЕНА</p>
-                                        <p class="fw-bold mb-0 fs-5"><strong>7500 - 12000 ₽</strong></p>
-                                    </div>
-                                    <a href="booking.html" class="btn btn-primary">Забронировать</a>
-                                </div>
-                            </div>
-                        </article>
-                    </div>
-
-                    <div class="col-md-6 col-lg-4">
-                        <article class="card catalog-card h-100" style="background-color: white;">
-                            <div class="card-body d-flex flex-column">
-                                <div class="d-flex justify-content-between align-items-center mb-3">
-                                    <span class="badge" style="background-color: #F1F5F9; color: #F97316;">СИСТЕМЫ ЭЛЕКТРИКИ</span>
-                                    <small class="text-muted">1 час</small>
-                                </div>
-                                <h3 class="card-title h5 fw-bold">Заправка газом кондиционера</h3>
-                                <p class="card-text flex-grow-1">Удаление оставшейся влаги из системы и точная заправка хладагентом.</p>
-                            </div>
-                            <div class="card-footer bg-white border-top">
-                                <div class="d-flex justify-content-between align-items-center">
-                                    <div>
-                                        <p class="text-uppercase small text-muted mb-1" style="font-size: 0.7rem;">ОРИЕНТИРОВОЧНАЯ ЦЕНА</p>
-                                        <p class="fw-bold mb-0 fs-5"><strong>5500 - 9000 ₽</strong></p>
-                                    </div>
-                                    <a href="booking.html" class="btn btn-primary">Забронировать</a>
-                                </div>
-                            </div>
-                        </article>
-                    </div>
-                </div>
+               <div id="services-container" class="row g-4">
+               </div>
             </section>
         </div>
     </main>
@@ -231,5 +106,7 @@
             </div>
         </div>
     </footer>
+    <script src="js/services.js"></script>
+    <script src="js/app.js"></script>
 </body>
 </html>
