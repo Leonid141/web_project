@@ -1,0 +1,191 @@
+:root {
+    --bs-primary: #F97316;
+    --bs-primary-rgb: 249, 115, 22;
+    --bs-body-font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --bs-body-bg: #F8FAFC;
+    --bs-body-color: #1E293B;
+}
+
+body {
+    font-family: var(--bs-body-font-family);
+    background-color: var(--bs-body-bg);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+.text-brand {
+    color: #F97316 !important;
+}
+
+.bg-brand {
+    background-color: #F97316 !important;
+}
+
+.border-brand {
+    border-color: #F97316 !important;
+}
+
+a.text-brand:hover {
+    color: #EA580C !important;
+}
+
+.btn-primary {
+    background-color: #F97316 !important;
+    border-color: #F97316 !important;
+    color: white !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+    background-color: #EA580C !important;
+    border-color: #EA580C !important;
+    color: white !important;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.25rem;
+}
+
+.navbar-dark .nav-link {
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.navbar-dark .nav-link.active {
+    color: #F97316 !important;
+}
+
+.hero {
+    background-color: #121214 !important;
+    color: white;
+    padding: 6rem 0 5rem;
+}
+
+.hero .badge {
+    display: inline-block;
+    border: 1px solid #F97316;
+    color: #F97316;
+    padding: 0.5rem 1.25rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+    background: transparent !important;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1.15;
+    max-width: 900px;
+    margin: 0 auto 1.5rem;
+    color: white !important;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 0 auto 2.5rem;
+    color: #CBD5E1;
+    font-size: 1.125rem;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.hero .search-form {
+    background: white;
+    border-radius: 12px;
+    padding: 0.5rem;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.hero .search-form input {
+    border: none;
+    outline: none;
+}
+
+.hero .search-form button {
+    background-color: #F97316;
+    color: white;
+    border: none;
+    padding: 1rem 1.75rem;
+    border-radius: 8px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.hero .search-form button:hover {
+    background-color: #EA580C;
+}
+
+.search-icon {
+    font-size: 1.25rem;
+    opacity: 0.5;
+}
+
+.service-card {
+    transition: transform 0.2s, box-shadow 0.2s;
+    height: 100%;
+}
+
+.service-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.icon-circle {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: #FFF7ED;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #F97316;
+    font-size: 1.5rem;
+}
+
+.auth-tabs .nav-link {
+    color: #64748B !important;
+    background: transparent !important;
+    font-weight: 600;
+    border-radius: 8px;
+    text-align: center;
+    transition: all 0.2s;
+}
+
+.auth-tabs .nav-link.active {
+    background: white !important;
+    color: #0F172A !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.auth-tabs .nav-link:hover:not(.active) {
+    color: #1E293B !important;
+}
+
+.bg-dark,
+.navbar-dark,
+footer,
+.admin-sidebar {
+    background-color: #121214 !important;
+}
+
+.form-control:focus {
+    border-color: #F97316 !important;
+    box-shadow: none !important;
+    outline: none;
+}
+    .hero {
+        padding: 3rem 0;
+    }
+}
