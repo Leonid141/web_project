@@ -119,40 +119,42 @@ if (bookingForm) {
         e.preventDefault();
         
         let isValid = true;
-        const phone = document.getElementById('bookPhone');
-        const carModel = document.getElementById('bookCarModel');
-        const date = document.getElementById('bookDate');
+        const brand = document.getElementById('bookBrand');
+        const model = document.getElementById('bookModel');
+        const year = document.getElementById('bookYear');
+        const plate = document.getElementById('bookPlate');
 
-        if (!isValidPhone(phone.value)) {
-            showError(phone, 'Введите корректный номер телефона');
+        if (brand.value.trim().length < 2) {
+            showError(brand, 'Укажите марку автомобиля');
             isValid = false;
         } else {
-            showSuccess(phone);
+            showSuccess(brand);
         }
 
-        if (carModel.value.trim().length < 3) {
-            showError(carModel, 'Укажите марку и модель автомобиля');
+        if (model.value.trim().length < 2) {
+            showError(model, 'Укажите модель автомобиля');
             isValid = false;
         } else {
-            showSuccess(carModel);
+            showSuccess(model);
         }
 
-        const selectedDate = new Date(date.value);
-        const today = new Date();
-        today.setHours(0, 0, 0, 0);
-        
-        if (!date.value) {
-            showError(date, 'Выберите дату');
-            isValid = false;
-        } else if (selectedDate < today) {
-            showError(date, 'Дата не может быть в прошлом');
+        const yearValue = parseInt(year.value);
+        if (!year.value || isNaN(yearValue) || yearValue < 1900 || yearValue > 2026) {
+            showError(year, 'Введите корректный год (1900-2026)');
             isValid = false;
         } else {
-            showSuccess(date);
+            showSuccess(year);
+        }
+
+        if (plate.value.trim().length < 5) {
+            showError(plate, 'Введите корректный номерной знак');
+            isValid = false;
+        } else {
+            showSuccess(plate);
         }
 
         if (isValid) {
-            alert('Бронирование успешно создано!');
+            alert('Бронирование успешно подтверждено! Мы свяжемся с вами.');
         }
     });
 }
