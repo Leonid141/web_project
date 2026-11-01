@@ -73,22 +73,22 @@
                             
                             <div class="row g-2 mb-4">
                                 <div class="col-4 col-md-2">
-                                    <button type="button" class="btn btn-outline-secondary w-100">Пн 15</button>
+                                    <button type="button" class="btn btn-outline-secondary w-100 date-btn">Пн 15</button>
                                 </div>
                                 <div class="col-4 col-md-2">
-                                    <button type="button" class="btn btn-outline-secondary w-100">Вт 16</button>
+                                    <button type="button" class="btn btn-outline-secondary w-100 date-btn">Вт 16</button>
                                 </div>
                                 <div class="col-4 col-md-2">
-                                    <button type="button" class="btn btn-primary w-100">Ср 17</button>
+                                    <button type="button" class="btn btn-primary w-100 date-btn active-date">Ср 17</button>
                                 </div>
                                 <div class="col-4 col-md-2">
-                                    <button type="button" class="btn btn-outline-secondary w-100">Чт 18</button>
+                                    <button type="button" class="btn btn-outline-secondary w-100 date-btn">Чт 18</button>
                                 </div>
                                 <div class="col-4 col-md-2">
-                                    <button type="button" class="btn btn-outline-secondary w-100">Пт 19</button>
+                                    <button type="button" class="btn btn-outline-secondary w-100 date-btn">Пт 19</button>
                                 </div>
                                 <div class="col-4 col-md-2">
-                                    <button type="button" class="btn btn-outline-secondary w-100">Сб 20</button>
+                                    <button type="button" class="btn btn-outline-secondary w-100 date-btn">Сб 20</button>
                                 </div>
                             </div>
 
@@ -96,22 +96,22 @@
                             
                             <div class="row g-2">
                                 <div class="col-6 col-md-4">
-                                    <button type="button" class="btn btn-outline-secondary w-100">08:00</button>
+                                    <button type="button" class="btn btn-outline-secondary w-100 time-btn">08:00</button>
                                 </div>
                                 <div class="col-6 col-md-4">
-                                    <button type="button" class="btn btn-dark w-100">09:30</button>
+                                    <button type="button" class="btn btn-dark w-100 time-btn active-time">09:30</button>
                                 </div>
                                 <div class="col-6 col-md-4">
-                                    <button type="button" class="btn btn-outline-secondary w-100">11:00</button>
+                                    <button type="button" class="btn btn-outline-secondary w-100 time-btn">11:00</button>
                                 </div>
                                 <div class="col-6 col-md-4">
-                                    <button type="button" class="btn btn-outline-secondary w-100">13:30</button>
+                                    <button type="button" class="btn btn-outline-secondary w-100 time-btn">13:30</button>
                                 </div>
                                 <div class="col-6 col-md-4">
-                                    <button type="button" class="btn btn-outline-secondary w-100">15:00</button>
+                                    <button type="button" class="btn btn-outline-secondary w-100 time-btn">15:00</button>
                                 </div>
                                 <div class="col-6 col-md-4">
-                                    <button type="button" class="btn btn-outline-secondary w-100">16:30</button>
+                                    <button type="button" class="btn btn-outline-secondary w-100 time-btn">16:30</button>
                                 </div>
                             </div>
                         </div>
@@ -120,23 +120,27 @@
                     <section class="card" style="background-color: white;">
                         <div class="card-body">
                             <h2 class="h4 fw-bold mb-4">Шаг 3: Информация о транспортном средстве</h2>
-                            <form action="#" method="post">
+                            <form id="bookingForm" novalidate>
                                 <div class="row g-3">
                                     <div class="col-md-6">
-                                        <label for="car-brand" class="form-label text-uppercase small fw-bold text-muted">Марка автомобиля</label>
-                                        <input type="text" class="form-control" id="car-brand" name="car-brand" value="Toyota">
+                                        <label for="bookBrand" class="form-label text-uppercase small fw-bold text-muted">Марка автомобиля</label>
+                                        <input type="text" class="form-control" id="bookBrand" placeholder="Например: Toyota">
                                     </div>
                                     <div class="col-md-6">
-                                        <label for="car-model" class="form-label text-uppercase small fw-bold text-muted">Модель автомобиля</label>
-                                        <input type="text" class="form-control" id="car-model" name="car-model" value="Camry">
+                                        <label for="bookModel" class="form-label text-uppercase small fw-bold text-muted">Модель автомобиля</label>
+                                        <input type="text" class="form-control" id="bookModel" placeholder="Например: Camry">
                                     </div>
                                     <div class="col-md-6">
-                                        <label for="car-year" class="form-label text-uppercase small fw-bold text-muted">Год</label>
-                                        <input type="number" class="form-control" id="car-year" name="car-year" value="2019" min="1900" max="2026">
+                                        <label for="bookYear" class="form-label text-uppercase small fw-bold text-muted">Год</label>
+                                        <input type="number" class="form-control" id="bookYear" placeholder="2019" min="1900" max="2026">
                                     </div>
                                     <div class="col-md-6">
-                                        <label for="license-plate" class="form-label text-uppercase small fw-bold text-muted">Номерной знак</label>
-                                        <input type="text" class="form-control" id="license-plate" name="license-plate" value="А543ВМ 197" placeholder="А 123 БВ 77">
+                                        <label for="bookPlate" class="form-label text-uppercase small fw-bold text-muted">Номерной знак</label>
+                                        <input type="text" class="form-control" id="bookPlate" placeholder="А 123 БВ 77">
+                                    </div>
+                                    <div class="col-12 mt-4">
+                                        <button type="button" class="btn btn-primary w-100 py-2">Подтвердить бронирование</button>
+                                        <a href="services.html" class="btn btn-outline-secondary w-100 mt-2 d-block text-center">Вернуться к каталогу</a>
                                     </div>
                                 </div>
                             </form>
@@ -223,5 +227,7 @@
             </div>
         </div>
     </footer>
+    <script src="js/validation.js"></script>
+    <script src="js/booking.js"></script>
 </body>
 </html>
