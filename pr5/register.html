@@ -51,25 +51,25 @@
                             </ul>
                         </nav>
 
-                        <form action="#" method="post">
+                        <form id="registerForm" novalidate>
                             <div class="mb-3">
-                                <label for="reg-email" class="form-label text-uppercase small fw-bold text-muted">Адрес электронной почты</label>
-                                <input type="email" class="form-control" id="reg-email" placeholder="Введите эл. почту" name="email" required>
+                                <label for="regEmail" class="form-label text-uppercase small fw-bold text-muted">Адрес электронной почты</label>
+                                <input type="email" class="form-control" id="regEmail" placeholder="Введите эл. почту" name="email">
                             </div>
                             <div class="mb-3">
-                                <label for="reg-login" class="form-label text-uppercase small fw-bold text-muted">Логин</label>
-                                <input type="text" class="form-control" id="reg-login" placeholder="Введите логин" name="login" required>
+                                <label for="regLogin" class="form-label text-uppercase small fw-bold text-muted">Логин</label>
+                                <input type="text" class="form-control" id="regLogin" placeholder="Введите логин" name="login">
                             </div>
                             <div class="mb-3">
-                                <label for="reg-password" class="form-label text-uppercase small fw-bold text-muted">Пароль</label>
-                                <input type="password" class="form-control" id="reg-password" placeholder="Введите пароль" name="password" required>
+                                <label for="regPassword" class="form-label text-uppercase small fw-bold text-muted">Пароль</label>
+                                <input type="password" class="form-control" id="regPassword" placeholder="Введите пароль" name="password">
                             </div>
                             <div class="mb-3">
-                                <label for="reg-password-confirm" class="form-label text-uppercase small fw-bold text-muted">Повторите пароль</label>
-                                <input type="password" class="form-control" id="reg-password-confirm" placeholder="Повторите пароль" name="password-confirm" required>
+                                <label for="regConfirmPassword" class="form-label text-uppercase small fw-bold text-muted">Повторите пароль</label>
+                                <input type="password" class="form-control" id="regConfirmPassword" placeholder="Повторите пароль" name="password-confirm">
                             </div>
                             <div class="form-check mb-4">
-                                <input class="form-check-input" type="checkbox" id="consent" name="consent" required>
+                                <input class="form-check-input" type="checkbox" id="consent" name="consent">
                                 <label class="form-check-label small text-muted" for="consent">
                                     Я даю согласие на обработку персональных данных
                                 </label>
@@ -113,5 +113,6 @@
             </div>
         </div>
     </footer>
+    <script src="js/validation.js"></script>
 </body>
 </html>
