@@ -71,16 +71,16 @@ if (registerForm) {
         e.preventDefault();
         
         let isValid = true;
-        const name = document.getElementById('regName');
+        const name = document.getElementById('regLogin');
         const email = document.getElementById('regEmail');
         const password = document.getElementById('regPassword');
         const confirmPassword = document.getElementById('regConfirmPassword');
 
-        if (name.value.trim().length < 2) {
-            showError(name, 'Имя должно содержать минимум 2 символа');
+        if (login.value.trim().length < 2) {
+            showError(login, 'Логин должен содержать минимум 2 символа');
             isValid = false;
         } else {
-            showSuccess(name);
+            showSuccess(login);
         }
 
         if (!isValidEmail(email.value)) {
