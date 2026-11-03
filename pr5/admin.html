@@ -141,36 +141,42 @@
                                     <th class="small text-uppercase">ДЕЙСТВИЯ</th>
                                 </tr>
                             </thead>
-                            <tbody>
-                                <tr>
+                            <tbody id="admin-table-body">
+                                <tr data-mechanic="gromov" data-status="confirmed">
                                     <td>Артем Соколов</td>
                                     <td>Toyota Camry (2019)</td>
                                     <td>Диагностика тормозов</td>
                                     <td>Ср, 17 июня, 09:30</td>
                                     <td>Виктор Громов</td>
                                     <td><span class="badge bg-success">ПОДТВЕРЖДЕНО</span></td>
-                                    <td><button type="button" class="btn btn-sm btn-outline-secondary">Управлять</button></td>
+                                    <td>
+                                        <button type="button" class="btn btn-sm btn-outline-secondary btn-manage">Управлять</button>
+                                    </td>
                                 </tr>
-                                <tr>
+                                
+                                <tr data-mechanic="zaitsev" data-status="pending">
                                     <td>Елена Новикова</td>
                                     <td>Honda Civic (2018)</td>
                                     <td>Замена масла и фильтра</td>
                                     <td>Ср, 17 июня, 11:00</td>
                                     <td>Роман Зайцев</td>
-                                    <td><span class="badge" style="background-color: #FEF3C7; color: #B45309;">В РАССМОТРЕНИИ</span></td>
+                                    <td><span class="badge bg-warning text-dark">В РАССМОТРЕНИИ</span></td>
                                     <td>
-                                        <button type="button" class="btn btn-sm btn-primary me-1">Подтвердить</button>
-                                        <button type="button" class="btn btn-sm btn-outline-secondary">Управлять</button>
+                                        <button type="button" class="btn btn-sm btn-primary me-1 btn-confirm">Подтвердить</button>
+                                        <button type="button" class="btn btn-sm btn-outline-secondary btn-manage">Управлять</button>
                                     </td>
                                 </tr>
-                                <tr>
+                                
+                                <tr data-mechanic="frolov" data-status="confirmed">
                                     <td>Андрей Попов</td>
                                     <td>Renault Logan (2020)</td>
                                     <td>Лазерная регулировка колес</td>
                                     <td>Чт, 18 июня, 13:30</td>
                                     <td>Евгений Фролов</td>
                                     <td><span class="badge bg-success">ПОДТВЕРЖДЕНО</span></td>
-                                    <td><button type="button" class="btn btn-sm btn-outline-secondary">Управлять</button></td>
+                                    <td>
+                                        <button type="button" class="btn btn-sm btn-outline-secondary btn-manage">Управлять</button>
+                                    </td>
                                 </tr>
                             </tbody>
                         </table>
@@ -211,5 +217,6 @@
             </div>
         </div>
     </footer>
+    <script src="js/admin.js"></script>
 </body>
 </html>
