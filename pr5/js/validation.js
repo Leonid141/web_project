@@ -71,7 +71,7 @@ if (registerForm) {
         e.preventDefault();
         
         let isValid = true;
-        const name = document.getElementById('regLogin');
+        const login = document.getElementById('regLogin');
         const email = document.getElementById('regEmail');
         const password = document.getElementById('regPassword');
         const confirmPassword = document.getElementById('regConfirmPassword');
