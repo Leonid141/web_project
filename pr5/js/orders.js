@@ -23,11 +23,3 @@ document.addEventListener('DOMContentLoaded', function() {
             }
         });
     });
-
-    const changeButtons = document.querySelectorAll('.btn-change-order');
-    changeButtons.forEach(button => {
-        button.addEventListener('click', function() {
-            alert('Открытие формы редактирования времени...\n(В ПР7 здесь будет переход на страницу редактирования или модальное окно)');
-        });
-    });
-});
