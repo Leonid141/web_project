@@ -189,3 +189,17 @@ footer,
     .hero {
         padding: 3rem 0;
     }
+
+.form-check-input:checked {
+    background-color: #F97316 !important;
+    border-color: #F97316 !important;
+}
+
+.form-check-input:focus {
+    border-color: #F97316 !important;
+    box-shadow: none !important;
+}
+
+.form-check-input:hover:not(:checked) {
+    border-color: #F97316 !important;
+}
