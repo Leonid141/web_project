@@ -180,7 +180,8 @@ footer,
     background-color: #121214 !important;
 }
 
-.form-control:focus {
+.form-control:focus,
+.form-select:focus {
     border-color: #F97316 !important;
     box-shadow: none !important;
     outline: none;
