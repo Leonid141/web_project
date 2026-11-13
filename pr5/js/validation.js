@@ -61,6 +61,7 @@ if (loginForm) {
 
         if (isValid) {
             alert('Вход выполнен успешно!');
+            window.location.href = 'orders.html';
         }
     });
 }
@@ -109,6 +110,7 @@ if (registerForm) {
 
         if (isValid) {
             alert('Регистрация прошла успешно!');
+            window.location.href = 'login.html';
         }
     });
 }
