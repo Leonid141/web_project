@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Бронирование услуги — AutoPro Service</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="main.html" class="logo">
+                ⚙️ AUTOPRO <span>SERVICE</span>
+            </a>
+            <ul>
+                <li><a href="main.html">Главная</a></li>
+                <li><a href="services.html">Услуги</a></li>
+                <li><a href="booking.html" class="active">Бронирование услуги</a></li>
+                <li><a href="orders.html">Заказы</a></li>
+                <li><a href="admin.html">Панель администратора</a></li>
+            </ul>
+            <div>
+                <a href="tel:89624253101">
+                    📞 8-962-425-31-01
+                </a>
+                <a href="login.html">Войти</a>
+                <a href="services.html" class="btn-primary">Записаться на приём</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="booking-page">
+        <nav class="stepper">
+            <ol>
+                <li class="completed">
+                    <span class="step-icon">✓</span>
+                    <span class="step-label">Выберите услугу</span>
+                    <span class="step-arrow">→</span>
+                </li>
+                <li class="active">
+                    <span class="step-icon">2</span>
+                    <span class="step-label"><strong>Выберите время</strong></span>
+                    <span class="step-arrow">→</span>
+                </li>
+                <li>
+                    <span class="step-icon">3</span>
+                    <span class="step-label">Информация об авто</span>
+                    <span class="step-arrow">→</span>
+                </li>
+                <li>
+                    <span class="step-icon">4</span>
+                    <span class="step-label">Подтверждение</span>
+                </li>
+            </ol>
+        </nav>
+
+        <h1>Бронирование услуги</h1>
+
+        <div class="booking-layout">
+            <div class="booking-form">
+                <section class="datetime-selection">
+                    <h2>Шаг 2: Выберите дату и время</h2>
+                    
+                    <div class="date-picker">
+                        <button type="button">Пн 15</button>
+                        <button type="button">Вт 16</button>
+                        <button type="button" class="active">Ср 17</button>
+                        <button type="button">Чт 18</button>
+                        <button type="button">Пт 19</button>
+                        <button type="button">Сб 20</button>
+                    </div>
+
+                    <p>Свободные места на Ср, 17 июня</p>
+                    <div class="time-slots">
+                        <button type="button">08:00</button>
+                        <button type="button" class="active">09:30</button>
+                        <button type="button">11:00</button>
+                        <button type="button">13:30</button>
+                        <button type="button">15:00</button>
+                        <button type="button">16:30</button>
+                    </div>
+                </section>
+
+                <section class="vehicle-info">
+                    <h2>Шаг 3: Информация о транспортном средстве</h2>
+                    <form action="#" method="post">
+                        <div class="form-grid">
+                            <div>
+                                <label for="car-brand">МАРКА АВТОМОБИЛЯ</label>
+                                <input type="text" id="car-brand" name="car-brand" value="Toyota">
+                            </div>
+                            <div>
+                                <label for="car-model">МОДЕЛЬ АВТОМОБИЛЯ</label>
+                                <input type="text" id="car-model" name="car-model" value="Camry">
+                            </div>
+                            <div>
+                                <label for="car-year">ГОД</label>
+                                <input type="number" id="car-year" name="car-year" value="2019" min="1900" max="2026">
+                            </div>
+                            <div>
+                                <label for="license-plate">НОМЕРНОЙ ЗНАК</label>
+                                <input type="text" id="license-plate" name="license-plate" value="А543ВМ 197" placeholder="А 123 МВ 77">
+                            </div>
+                        </div>
+                    </form>
+                </section>
+            </div>
+
+            <aside class="booking-summary">
+                <h2>Краткое описание бронирования</h2>
+                <div class="summary-service">
+                    <div class="icon-circle">🔧</div>
+                    <div>
+                        <p><strong>Замена тормозных колодок</strong></p>
+                        <p>Категория тормозов и роторов</p>
+                    </div>
+                </div>
+                <table>
+                    <tbody>
+                        <tr>
+                            <th>Дата</th>
+                            <td>Ср, 17 июня</td>
+                        </tr>
+                        <tr>
+                            <th>Выбранное время</th>
+                            <td>09:30</td>
+                        </tr>
+                        <tr>
+                            <th>Предполагаемый ремонт</th>
+                            <td>6000.00 ₽</td>
+                        </tr>
+                        <tr>
+                            <th>Плата за диагностику</th>
+                            <td>1500.00 ₽</td>
+                        </tr>
+                        <tr>
+                            <th><strong>Общий диапазон суммы</strong></th>
+                            <td><strong>7500 - 12000 ₽</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <button type="button" class="btn-primary">Подтвердить бронирование</button>
+                <a href="services.html">Вернуться к каталогу</a>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <div class="footer-logo">
+                    ⚙️ AUTOPRO SERVICE
+                </div>
+                <p>Профессиональная диагностика, ремонт и регулярное техническое обслуживание. Обеспечение потребностей вашего автомобиля с абсолютной прозрачностью и соблюдением высоких современных стандартов.</p>
+            </div>
+            <div>
+                <h2>УСЛУГИ</h2>
+                <ul>
+                    <li><a href="services.html">Диагностика моторного масла</a></li>
+                    <li><a href="services.html">Замена тормозных колодок</a></li>
+                    <li><a href="services.html">Регулировка положения колёс и шин</a></li>
+                    <li><a href="services.html">Системы электрики</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2>ПОСЕТИТЕ НАШ МАГАЗИН</h2>
+                <address>
+                    г. Москва, ул. Автозаводская, д. 23, стр. 1<br>
+                    Пн - Сб: 8:00 - 18:00
+                </address>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Сервис AutoPro. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>

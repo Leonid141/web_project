@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Заказы — AutoPro Service</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="main.html" class="logo">
+                ️⚙️ AUTOPRO <span>SERVICE</span>
+            </a>
+            <ul>
+                <li><a href="main.html">Главная</a></li>
+                <li><a href="services.html">Услуги</a></li>
+                <li><a href="booking.html">Бронирование услуги</a></li>
+                <li><a href="orders.html" class="active">Заказы</a></li>
+                <li><a href="admin.html">Панель администратора</a></li>
+            </ul>
+            <div>
+                <a href="tel:89624253101">
+                    📞 8-962-425-31-01
+                </a>
+                <a href="login.html">Войти</a>
+                <a href="services.html" class="btn-primary">Записаться на приём</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="orders-page">
+        <header class="page-header">
+            <div>
+                <h1>С возвращением, Антон Петров!</h1>
+                <p>Отслеживайте процессы обслуживания автомобилей и текущие встречи с сервисными службами.</p>
+            </div>
+            <div>
+                <a href="booking.html" class="btn-primary">
+                    <span class="btn-icon">+</span> Забронировать новую услугу
+                </a>
+                <button type="button" class="btn-secondary">Добавить новый транспорт</button>
+            </div>
+        </header>
+
+        <div class="orders-layout">
+            <div class="orders-main">
+                <section class="upcoming-bookings">
+                    <h2>Предстоящие встречи</h2>
+                    <article class="booking-card">
+                        <div class="booking-card-header">
+                            <span class="status confirmed">ПОДТВЕРЖДЕНО</span>
+                            <p>ID: 1</p>
+                        </div>
+                        <h3>Замена тормозных колодок</h3>
+                        <p>Toyota Camry (2019) • А543ВМ 197</p>
+                        <p>Ср, 17 июня, 09:30</p>
+                        <p>Назначен: механик Евгений</p>
+                        <div class="booking-card-actions">
+                            <button type="button" class="btn-secondary">Изменить встречу</button>
+                            <button type="button" class="btn-secondary">Отменить встречу</button>
+                        </div>
+                    </article>
+                </section>
+
+                <section class="history-table">
+                    <h2>История бронирования</h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ДАТА</th>
+                                <th>ЗАПРАШИВАЕМАЯ УСЛУГА</th>
+                                <th>ТРАНСПОРТ</th>
+                                <th>СТОИМОСТЬ</th>
+                                <th>СТАТУС</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>12 мая 2026 года</td>
+                                <td>Компьютерная диагностика + Многоточечная проверка</td>
+                                <td>Toyota Camry</td>
+                                <td>4500.00 ₽</td>
+                                <td><span class="status confirmed">ПОДТВЕРЖДЕНО</span></td>
+                            </tr>
+                            <tr>
+                                <td>3 апреля 2026 года</td>
+                                <td>Полная промывка и замена синтетического масла</td>
+                                <td>Ford Focus 3</td>
+                                <td>5000.00 ₽</td>
+                                <td><span class="status confirmed">ПОДТВЕРЖДЕНО</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+            </div>
+
+            <aside class="cars-sidebar">
+                <h2>Машины</h2>
+                <article class="car-card">
+                    <h3>Toyota Camry (2019)</h3>
+                    <dl>
+                        <dt>Гос. номер</dt>
+                        <dd>А543ВМ 197</dd>
+                        <dt>Спецификация</dt>
+                        <dd>Серебристый • 4-цилиндра объем 2,5 л</dd>
+                    </dl>
+                </article>
+                <article class="car-card">
+                    <h3>Ford Focus 3 (2010)</h3>
+                    <dl>
+                        <dt>Гос. номер</dt>
+                        <dd>Е141КН 197</dd>
+                        <dt>Спецификация</dt>
+                        <dd>Матово-черный • 1.5 л EcoBoost</dd>
+                    </dl>
+                </article>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <div class="footer-logo">
+                    ⚙️ AUTOPRO SERVICE
+                </div>
+                <p>Профессиональная диагностика, ремонт и регулярное техническое обслуживание. Обеспечение потребностей вашего автомобиля с абсолютной прозрачностью и соблюдением высоких современных стандартов.</p>
+            </div>
+            <div>
+                <h2>УСЛУГИ</h2>
+                <ul>
+                    <li><a href="services.html">Диагностика моторного масла</a></li>
+                    <li><a href="services.html">Замена тормозных колодок</a></li>
+                    <li><a href="services.html">Регулировка положения колёс и шин</a></li>
+                    <li><a href="services.html">Системы электрики</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2>ПОСЕТИТЕ НАШ МАГАЗИН</h2>
+                <address>
+                    г. Москва, ул. Автозаводская, д. 23, стр. 1<br>
+                    Пн - Сб: 8:00 - 18:00
+                </address>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Сервис AutoPro. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>

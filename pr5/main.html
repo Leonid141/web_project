@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoPro Service — Профессиональный автосервис</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/bootstrap.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="main.html">
+                ⚙️ AUTOPRO <span class="text-brand">SERVICE</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="main.html">Главная</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Услуги</a></li>
+                    <li class="nav-item"><a class="nav-link" href="booking.html">Бронирование услуги</a></li>
+                    <li class="nav-item"><a class="nav-link" href="orders.html">Заказы</a></li>
+                    <li class="nav-item"><a class="nav-link" href="admin.html">Панель администратора</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-3">
+                    <a href="tel:89624253101" class="text-white text-decoration-none">📞 8-962-425-31-01</a>
+                    <a href="login.html" class="text-white text-decoration-none">Войти</a>
+                    <a href="services.html" class="btn btn-primary">Записаться на приём</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero text-center py-5">
+            <div class="container">
+                <p class="badge text-brand d-inline-block mb-3">ПРОФЕССИОНАЛЬНЫЙ УХОД ЗА АВТОМОБИЛЕМ • 5-ЗВЁЗДОЧНЫЙ СЕРВИС</p>
+                <h1 class="fw-bold mb-4">Удобное бронирование автосервиса у вас под рукой</h1>
+                <p class="mb-4">Выбирайте сертифицированных механиков премиум-класса, прозрачные цены и мгновенное планирование. Поддерживайте максимальную производительность вашего автомобиля.</p>
+                
+                <form action="services.html" method="get" class="search-form d-flex align-items-center bg-white rounded-3 p-2 mx-auto" style="max-width: 700px;">
+                    <span class="search-icon px-3">🔍</span>
+                    <input 
+                        type="search" 
+                        id="service-search" 
+                        name="search" 
+                        class="form-control border-0 flex-grow-1"
+                        placeholder="В каком сервисном обслуживании нуждается ваш автомобиль? (например, замена масла...)"
+                    >
+                    <button type="submit" class="btn btn-primary ms-2">Поиск по каталогу</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="services py-5">
+            <div class="container">
+                <p class="subtitle text-uppercase fw-bold text-brand mb-3" style="font-size: 0.8rem; letter-spacing: 0.15em;">СЕРТИФИЦИРОВАННЫЙ РЕМОНТ АВТОМОБИЛЕЙ</p>
+                <h2 class="fw-bold mb-4">Рекомендуемые диагностические и механические услуги</h2>
+                
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3">
+                        <article class="card service-card h-100" style="background-color: white;">
+                            <div class="card-body d-flex flex-column">
+                                <div class="icon-circle mb-3">🛢️</div>
+                                <h3 class="card-title h5 fw-bold">Замена синтетического масла</h3>
+                                <p class="card-text flex-grow-1">Полное обновление синтетического масла премиум-класса с заменой фильтра и глубокой многоточечной проверкой.</p>
+                            </div>
+                            <div class="card-footer bg-white border-top d-flex justify-content-between align-items-center">
+                                <p class="price mb-0"><strong>3500 - 6000 ₽</strong></p>
+                                <a href="booking.html" class="text-decoration-none text-brand fw-semibold">Забронировать сейчас →</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3">
+                        <article class="card service-card h-100" style="background-color: white;">
+                            <div class="card-body d-flex flex-column">
+                                <div class="icon-circle mb-3">🛞</div>
+                                <h3 class="card-title h5 fw-bold">Ротация и балансировка шин</h3>
+                                <p class="card-text flex-grow-1">Продлите срок службы шин благодаря высокоточной балансировке, калибровке и высокоэффективной перекрёстной ротации.</p>
+                            </div>
+                            <div class="card-footer bg-white border-top d-flex justify-content-between align-items-center">
+                                <p class="price mb-0"><strong>2000 - 4500 ₽</strong></p>
+                                <a href="booking.html" class="text-decoration-none text-brand fw-semibold">Забронировать сейчас →</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3">
+                        <article class="card service-card h-100" style="background-color: white;">
+                            <div class="card-body d-flex flex-column">
+                                <div class="icon-circle mb-3">💻</div>
+                                <h3 class="card-title h5 fw-bold">Компьютерная диагностика</h3>
+                                <p class="card-text flex-grow-1">Полное сканирование аппаратной системы с помощью профессиональной компьютерной диагностики для выявления неисправностей, приводящих к загоранию индикатора "проверьте двигатель".</p>
+                            </div>
+                            <div class="card-footer bg-white border-top d-flex justify-content-between align-items-center">
+                                <p class="price mb-0"><strong>4000 - 6000 ₽</strong></p>
+                                <a href="booking.html" class="text-decoration-none text-brand fw-semibold">Забронировать сейчас →</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3">
+                        <article class="card service-card h-100" style="background-color: white;">
+                            <div class="card-body d-flex flex-column">
+                                <div class="icon-circle mb-3">🎨</div>
+                                <h3 class="card-title h5 fw-bold">Ремонт и покраска кузова</h3>
+                                <p class="card-text flex-grow-1">Профессиональное удаление мелких вмятин, восстановление развал-схождения и покраска кузова высококачественным глянцевым лакокрасочным покрытием в соответствии с цветом кузова.</p>
+                            </div>
+                            <div class="card-footer bg-white border-top d-flex justify-content-between align-items-center">
+                                <p class="price mb-0"><strong>Индивидуальный расчёт</strong></p>
+                                <a href="booking.html" class="text-decoration-none text-brand fw-semibold">Забронировать сейчас →</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="how-it-works py-5 bg-light">
+            <div class="container">
+                <p class="subtitle text-uppercase fw-bold text-brand text-center mb-3" style="font-size: 0.8rem; letter-spacing: 0.15em;">ПРОСТОЕ БРОНИРОВАНИЕ</p>
+                <h2 class="text-center fw-bold mb-5">Как это работает</h2>
+                
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="step">
+                            <p class="step-number display-4 fw-bold text-muted mb-3">01</p>
+                            <h3 class="h5 fw-bold mb-3">Выберите нужную услугу</h3>
+                            <p>Выбирайте из наших структурированных, сертифицированных каталогов по диагностике, ремонту двигателей и конструкций с прозрачными ценовыми рекомендациями.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="step">
+                            <p class="step-number display-4 fw-bold text-muted mb-3">02</p>
+                            <h3 class="h5 fw-bold mb-3">Выберите дату и время</h3>
+                            <p>Выберите удобное время для записи на приём прямо из нашего виджета календаря в соответствии со специальными возможностями механиков на месте.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="step">
+                            <p class="step-number display-4 fw-bold text-muted mb-3">03</p>
+                            <h3 class="h5 fw-bold mb-3">Подтвердите и приезжайте</h3>
+                            <p>Укажите марку/модель вашего автомобиля, подтвердите детали и просто приезжайте. Ваш диагностический центр предварительно назначен и готов к работе.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-5">
+                    <div class="footer-logo d-flex align-items-center gap-2 mb-3 fw-bold fs-5">
+                        ️⚙️ AUTOPRO SERVICE
+                    </div>
+                    <p class="text-white-50">Профессиональная диагностика, ремонт и регулярное техническое обслуживание. Обеспечение потребностей вашего автомобиля с абсолютной прозрачностью и соблюдением высоких современных стандартов.</p>
+                </div>
+                <div class="col-lg-3">
+                    <h2 class="h6 text-uppercase fw-bold mb-3">УСЛУГИ</h2>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="services.html" class="text-decoration-none text-white-50">Диагностика моторного масла</a></li>
+                        <li class="mb-2"><a href="services.html" class="text-decoration-none text-white-50">Замена тормозных колодок</a></li>
+                        <li class="mb-2"><a href="services.html" class="text-decoration-none text-white-50">Регулировка положения колёс и шин</a></li>
+                        <li class="mb-2"><a href="services.html" class="text-decoration-none text-white-50">Системы электрики</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h2 class="h6 text-uppercase fw-bold mb-3">ПОСЕТИТЕ НАШ МАГАЗИН</h2>
+                    <address class="fst-normal text-white-50">
+                        г. Москва, ул. Автозаводская, д. 23, стр. 1<br>
+                        Пн - Сб: 8:00 - 18:00
+                    </address>
+                </div>
+            </div>
+            <div class="footer-bottom border-top border-secondary pt-3 mt-4 text-start">
+                <p class="mb-0 text-white-50 small">&copy; 2026 Сервис AutoPro. Все права защищены. Профессиональные современные автомеханики.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

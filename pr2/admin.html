@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Панель администратора — AutoPro Service</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="main.html">AUTOPRO SERVICE</a>
+            <ul>
+                <li><a href="main.html">Главная</a></li>
+                <li><a href="services.html">Услуги</a></li>
+                <li><a href="booking.html">Бронирование услуги</a></li>
+                <li><a href="orders.html">Заказы</a></li>
+                <li><a href="admin.html">Панель администратора</a></li>
+            </ul>
+            <div>
+                <a href="tel:89624253101">8-962-425-31-01</a>
+				<a href="login.html">Войти</a>
+                <a href="services.html">Записаться на приём</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <aside>
+            <nav>
+                <ul>
+                    <li><a href="admin.html">Панель управления</a></li>
+                    <li><a href="orders.html">Заказы</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <section>
+            <header>
+                <h1>Панель управления бронью</h1>
+                <p>Управляйте текущими бронированиями, назначениями и журналами расписаний.</p>
+                <div>
+                    <button type="button">Просмотр списка</button>
+                    <button type="button">Просмотр календаря</button>
+                    <a href="booking.html">Новое бронирование</a>
+                </div>
+            </header>
+
+            <section>
+				<h2>Статистика</h2>
+                <article>
+                    <h3>ЗАКАЗЫ НА СЕГОДНЯ</h3>
+                    <p><strong>12</strong></p>
+                    <p>+2 по сравнению со вчерашним днем</p>
+                </article>
+                <article>
+                    <h3>ЕЖЕДНЕВНЫЙ ДОХОД</h3>
+                    <p><strong>68500.00 ₽</strong></p>
+                    <p>+15% по сравнению со средним показателем</p>
+                </article>
+                <article>
+                    <h3>АКТИВНЫЕ КЛИЕНТЫ</h3>
+                    <p><strong>245</strong></p>
+                    <p>+18 новых регистраций</p>
+                </article>
+                <article>
+                    <h3>СРЕДНИЙ РЕЙТИНГ</h3>
+                    <p><strong>4.7 / 5.0</strong></p>
+                    <p>На основе 850 отзывов</p>
+                </article>
+            </section>
+
+            <section>
+                <header>
+                    <h2>Активная регистрация для бронирования</h2>
+                    <div>
+                        <label for="filter-mechanic">Все механики</label>
+                        <select id="filter-mechanic" name="mechanic">
+                            <option value="all">Все механики</option>
+                            <option value="gromov">Виктор Громов</option>
+                            <option value="zaitsev">Роман Зайцев</option>
+                            <option value="frolov">Евгений Фролов</option>
+                        </select>
+                        <label for="filter-status">Все статусы</label>
+                        <select id="filter-status" name="status">
+                            <option value="all">Все статусы</option>
+                            <option value="confirmed">Подтверждено</option>
+                            <option value="pending">В рассмотрении</option>
+                        </select>
+                    </div>
+                </header>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>КЛИЕНТ</th>
+                            <th>СПЕЦИФИКАЦИЯ АВТО</th>
+                            <th>ЗАПРОС НА ОБСЛУЖИВАНИЕ</th>
+                            <th>ДАТА И ВРЕМЯ</th>
+                            <th>МЕХАНИК</th>
+                            <th>СТАТУС</th>
+                            <th>ДЕЙСТВИЯ</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Артем Соколов</td>
+                            <td>Toyota Camry (2019)</td>
+                            <td>Диагностика тормозов</td>
+                            <td>Ср, 17 июня, 09:30</td>
+                            <td>Виктор Громов</td>
+                            <td>ПОДТВЕРЖДЕНО</td>
+                            <td><button type="button">Управлять</button></td>
+                        </tr>
+                        <tr>
+                            <td>Елена Новикова</td>
+                            <td>Honda Civic (2018)</td>
+                            <td>Замена масла и фильтра</td>
+                            <td>Ср, 17 июня, 11:00</td>
+                            <td>Роман Зайцев</td>
+                            <td>В РАССМОТРЕНИИ</td>
+                            <td>
+                                <button type="button">Подтвердить</button>
+                                <button type="button">Управлять</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Андрей Попов</td>
+                            <td>Renault Logan (2020)</td>
+                            <td>Лазерная регулировка колес</td>
+                            <td>Чт, 18 июня, 13:30</td>
+                            <td>Евгений Фролов</td>
+                            <td>ПОДТВЕРЖДЕНО</td>
+                            <td><button type="button">Управлять</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </section>
+    </main>
+</body>
+</html>
