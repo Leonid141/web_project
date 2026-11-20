@@ -163,12 +163,6 @@ function Login() {
                   {loading ? 'Вход...' : 'Авторизоваться'}
                 </button>
               </form>
-
-              <div className="mt-3 p-2 bg-light rounded small text-center">
-                <strong>Тестовый аккаунт:</strong><br />
-                Email: anton@example.com<br />
-                Пароль: 123456
-              </div>
             </div>
           </div>
         </div>
