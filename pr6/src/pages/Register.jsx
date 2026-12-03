@@ -90,8 +90,10 @@ function Register() {
       
       const user = await register(formData.email, formData.login, formData.password);
       
+      localStorage.setItem('user', JSON.stringify(user));
+
       alert(`Регистрация успешна!\nЛогин: ${user.login}\nEmail: ${user.email}`);
-      navigate('/login');
+      navigate('/orders');
     } catch (err) {
       setApiError(err.message || 'Не удалось зарегистрироваться. Попробуйте другой email.');
     } finally {
