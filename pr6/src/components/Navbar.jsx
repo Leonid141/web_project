@@ -10,7 +10,7 @@ function Navbar() {
         <Link className="navbar-brand fw-bold" to="/">
           ⚙️ AUTOPRO <span className="text-brand">SERVICE</span>
         </Link>
-        <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Открыть меню навигации">
           <span className="navbar-toggler-icon"></span>
         </button>
         <div className="collapse navbar-collapse" id="mainNav">
