@@ -1,0 +1,12 @@
+node_modules
+dist
+build
+.git
+.vscode
+.idea
+*.md
+!README.md
+.env
+.env.local
+Dockerfile
+docker-compose*.yml
