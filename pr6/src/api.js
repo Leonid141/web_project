@@ -1,4 +1,4 @@
-const API_BASE_URL = 'http://localhost:5269/api';
+const API_BASE_URL = '/api';
 
 export const getServices = async (category = '', search = '') => {
   const params = new URLSearchParams();

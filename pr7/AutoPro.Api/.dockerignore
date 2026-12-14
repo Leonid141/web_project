@@ -1,0 +1,10 @@
+bin
+obj
+.vs
+.vscode
+*.user
+.git
+*.md
+!README.md
+.env
+.env.local

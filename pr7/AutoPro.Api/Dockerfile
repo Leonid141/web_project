@@ -16,6 +16,6 @@ EXPOSE 8080
 
 ENV ASPNETCORE_ENVIRONMENT=Production
 ENV ASPNETCORE_URLS=http://+:8080
-ENV ConnectionStrings__DefaultConnection=Host=db;Port=5432;Database=autopro;Username=postgres;Password=postgres123
+ENV ConnectionStrings__DefaultConnection=Host=db;Port=5432;Database=autopro;Username=postgres;Password=postgres
 
 ENTRYPOINT ["dotnet", "AutoPro.Api.dll"]

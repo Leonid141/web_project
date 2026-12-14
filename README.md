@@ -11,7 +11,7 @@
 ### Запуск одной командой
 
 ```bash
-git clone https://github.com/ВАШ_НИК/autopro-service.git
+git clone https://github.com/Leonid141/autopro-service.git
 cd autopro-service
 
 docker-compose up --build
