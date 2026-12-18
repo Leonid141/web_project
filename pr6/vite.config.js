@@ -5,4 +5,14 @@ import basicSsl from '@vitejs/plugin-basic-ssl'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), basicSsl()],
+  server: {
+    port: 5173,
+    proxy: {
+      '/api': {
+        target: 'http://localhost:5269',
+        changeOrigin: true,
+        secure: false,
+      }
+    }
+  }
 })

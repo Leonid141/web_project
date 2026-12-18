@@ -111,7 +111,7 @@ function Admin() {
               <Link className="nav-link active text-white rounded px-3 py-2 mb-1" to="/admin" style={{background: '#F97316'}}>Панель управления</Link>
             </li>
             <li className="nav-item">
-              <Link className="nav-link text-white-50 rounded px-3 py-2 mb-1" to="/orders">Заказы</Link>
+              <Link className="nav-link text-white-50 rounded px-3 py-2 mb-1" to="/orders">Мои заказы</Link>
             </li>
             <li className="nav-item">
               <Link className="nav-link text-white-50 rounded px-3 py-2 mb-1" to="/services">Услуги</Link>
