@@ -1,25 +1,19 @@
-// ФУНКЦИЯ 1: Вывод услуг на страницу (ПРАВИЛЬНАЯ ВЕРСИЯ)
 function renderServices(servicesToRender) {
     const container = document.getElementById('services-container');
     
     if (!container) return;
     
-    // Очищаем контейнер
     container.innerHTML = '';
     
-    // Если ничего не найдено
     if (servicesToRender.length === 0) {
         container.innerHTML = '<p class="text-center text-muted py-5">Услуги не найдены</p>';
         return;
     }
     
-    // Создаём карточки из массива объектов
     servicesToRender.forEach(service => {
-        // 1. Сначала создаём колонку Bootstrap (ОБЯЗАТЕЛЬНО!)
         const col = document.createElement('div');
         col.className = 'col-md-6 col-lg-4';
         
-        // 2. Внутрь колонки кладём саму карточку
         col.innerHTML = `
             <article class="card catalog-card h-100" style="background-color: white;">
                 <div class="card-body d-flex flex-column">
@@ -42,12 +36,10 @@ function renderServices(servicesToRender) {
             </article>
         `;
         
-        // 3. Добавляем колонку с карточкой в контейнер
         container.appendChild(col);
     });
 }
 
-// ФУНКЦИЯ 2: Поиск по тексту
 function filterBySearch(services, searchText) {
     const search = searchText.toLowerCase().trim();
     if (!search) return services;
@@ -59,13 +51,11 @@ function filterBySearch(services, searchText) {
     );
 }
 
-// ФУНКЦИЯ 3: Фильтр по категории
 function filterByCategory(services, category) {
     if (category === 'all' || !category) return services;
     return services.filter(service => service.category === category);
 }
 
-// ФУНКЦИЯ 4: Сортировка
 function sortServices(services, sortBy) {
     const sorted = [...services];
     
@@ -97,7 +87,6 @@ function sortServices(services, sortBy) {
     return sorted;
 }
 
-// ГЛАВНАЯ ФУНКЦИЯ: Обновление списка
 function updateServicesList() {
     const searchText = document.getElementById('service-search')?.value || '';
     const category = document.getElementById('category-filter')?.value || 'all';
@@ -110,7 +99,6 @@ function updateServicesList() {
     renderServices(filtered);
 }
 
-// ПОДКЛЮЧЕНИЕ ОБРАБОТЧИКОВ СОБЫТИЙ
 document.addEventListener('DOMContentLoaded', function() {
     if (!document.getElementById('services-container')) return;
     
