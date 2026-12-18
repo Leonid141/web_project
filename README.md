@@ -11,8 +11,8 @@
 ### Запуск одной командой
 
 ```bash
-git clone https://github.com/Leonid141/autopro-service.git
-cd autopro-service
+git clone https://github.com/Leonid141/web_project.git
+cd web_project
 
 docker-compose up --build - Пересобрать образы и запустить
 docker-compose up --build -d - Пересобрать и запустить в фоне
